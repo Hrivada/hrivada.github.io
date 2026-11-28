@@ -165,7 +165,7 @@ h1, h2, h3,
   color: #d7e3e6;
 }
  
-/* Barra lateral: empieza debajo del banner y acompaña al bajar */
+/* Barra lateral (primera versión, la segunda de abajo la sustituye) */
 @media screen and (min-width: 1024px) {
   .sidebar {
     position: sticky;
@@ -180,7 +180,7 @@ h1, h2, h3,
   }
 }
 
-/* Barra lateral junto al texto, con el avatar montado sobre el borde del banner */
+/* Barra lateral junto al texto (el banner de la portada ya no existe) */
 @media screen and (min-width: 1024px) {
   .sidebar {
     position: relative;
