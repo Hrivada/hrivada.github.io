@@ -16,7 +16,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Collect external URLs from the content
         run: |
-          grep -rhoE 'https?://[^] )"<>`]+' _pages _publications _talks _data README.md CITATION.cff \
+          grep -rhoE 'https?://[^] )"<>`]+' _pages _publications _talks _data/*.yml README.md CITATION.cff \
             | grep -v '[{}]' | sed -E 's/[.,;:*]+$//' | sort -u > urls.txt
           wc -l urls.txt
       - name: Check external links
