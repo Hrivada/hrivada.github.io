@@ -14,6 +14,7 @@ Recursos breves y gratuitos construidos a partir de la literatura publicada sobr
 <div class="hr-cards" markdown="1">
 - [**La revisión en una página**](/es/recursos/revision/): flujo de selección, hallazgos principales y madurez de la evidencia.
 - [**La revisión, sin tecnicismos**](/es/recursos/resumen/): un resumen sin jerga para clínicas, asociaciones y personas curiosas.
+- [**Estudios clave de la revisión**](/es/recursos/estudios-clave/): 12 estudios de la Tabla 1, filtrables por material, cada uno con su DOI.
 - [**Guía de materiales**](/es/recursos/materiales/): PLA, PETG, ABS, TPU, poliamidas, PEEK/PEI y composites de fibra de carbono de un vistazo, con los valores recogidos en la revisión.
 - [**Selector de material**](/es/recursos/selector/): cuatro preguntas y una orientación cualitativa sobre qué polímero considerar.
 - [**Explorador de parámetros de impresión**](/es/recursos/explorador/): un esquema interactivo de cómo cambian una pieza la orientación, la altura de capa y el relleno (tendencias cualitativas).

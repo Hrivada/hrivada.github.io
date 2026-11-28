@@ -27,7 +27,7 @@ Un resumen para clínicas veterinarias, asociaciones y cualquier persona curiosa
 
 ## Qué se desconoce todavía
 
-La mayoría de la evidencia procede de piezas de ensayo pequeñas y de componentes. Hay poca evidencia de estudios con animales y menos aún de uso clínico. Por eso esta revisión **no** dice que un dispositivo impreso sea seguro para un animal concreto: dice qué hay que mirar antes de probarlo.
+La mayoría de la evidencia procede de piezas de ensayo pequeñas y de componentes. La evidencia de estudios de laboratorio (preclínicos) es limitada y la clínica es aún más escasa: para algunos materiales no existe ninguna. Por eso esta revisión **no** dice que un dispositivo impreso sea seguro para un animal concreto: dice qué hay que mirar antes de probarlo.
 
 ## Para seguir
 

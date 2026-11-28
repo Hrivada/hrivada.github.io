@@ -27,7 +27,7 @@ Could a splint or a prosthesis for an animal be printed in 3D with an ordinary d
 
 ## What is still unknown
 
-Most of the evidence comes from small test pieces and parts. There is little evidence from animal studies and even less from clinical use. So this review does **not** say that any printed device is safe for a particular animal; it says what to look at before trying.
+Most of the evidence comes from small test pieces and parts. Evidence from laboratory (preclinical) studies is limited, and clinical evidence is even scarcer: for some materials there is none at all. So this review does **not** say that any printed device is safe for a particular animal; it says what to look at before trying.
 
 ## Where to go next
 

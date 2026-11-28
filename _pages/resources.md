@@ -13,6 +13,7 @@ Short, free resources built from the published literature on 3D-printed personal
 
 <div class="hr-cards" markdown="1">
 - [**The review in one page**](/resources/review-in-one-page/): selection flow, main findings and how mature the evidence is.
+- [**Key studies from the review**](/resources/key-studies/): 12 studies from Table 1, filterable by material, each with its DOI.
 - [**Materials guide**](/resources/materials/): PLA, PETG, ABS, TPU, polyamides, PEEK/PEI and carbon-fibre composites at a glance, with values reported in the review.
 - [**The review in plain language**](/resources/plain-language/): a jargon-free summary for clinics, associations and the curious.
 - [**Material selector**](/resources/selector/): four questions and a qualitative orientation on which polymer to consider.

@@ -544,3 +544,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .hr-search-out li { margin: 0 0 0.9em; padding: 0.7em 1em; background: var(--hr-card); border: 1px solid var(--global-border-color); border-radius: 8px; }
 .hr-search-out a { font-family: "Lora", Georgia, serif; font-weight: 600; }
 .hr-search-out p { margin: 0.25em 0 0; font-size: 0.9em; color: var(--global-text-color-light); }
+
+/* Filtro de estudios clave */
+.hr-fam-l { font-weight: 600; margin-right: 0.4em; }
+.hr-fam { font: inherit; padding: 0.3em 0.6em; border: 1px solid var(--global-border-color); border-radius: 6px; background: var(--hr-card); color: var(--global-text-color); margin-bottom: 1em; }
