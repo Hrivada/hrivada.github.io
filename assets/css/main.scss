@@ -272,26 +272,29 @@ h1, h2, h3,
   font-size: 0.9em;
   color: var(--global-text-color-light);
 }
+/* Flechas gruesas dibujadas con máscara SVG (el glifo ➝ salía fino y desalineado) */
 .hr-step:not(:last-child)::after {
-  content: "\2192";
+  content: "";
   position: absolute;
-  right: -1.7em;
+  right: -2em;
   top: 50%;
+  width: 1.8em;
+  height: 1.8em;
   transform: translateY(-50%);
-  font-size: 1.4em;
-  color: var(--hr-orange-dark);
+  background: var(--hr-orange-dark);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3 12h15M12 5l7 7-7 7' fill='none' stroke='black' stroke-width='3.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3 12h15M12 5l7 7-7 7' fill='none' stroke='black' stroke-width='3.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
 }
 @media screen and (max-width: 700px) {
   .hr-stats { gap: 0.5em; }
   .hr-stat strong { font-size: 1.5em; }
   .hr-flow { flex-direction: column; gap: 1.8em; }
   .hr-step:not(:last-child)::after {
-    content: "\2193";
     right: auto;
     left: 50%;
     top: auto;
-    bottom: -1.6em;
-    transform: translateX(-50%);
+    bottom: -2em;
+    transform: translateX(-50%) rotate(90deg);
   }
 }
 
