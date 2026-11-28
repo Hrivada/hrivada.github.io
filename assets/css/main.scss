@@ -419,3 +419,48 @@ h1, h2, h3,
   overflow-x: auto;
   font-size: 0.85em;
 }
+
+/* Glosario como tarjetas */
+.hr-gl-q {
+  width: 100%;
+  max-width: 100%;
+  padding: 0.6em 0.9em;
+  margin: 0.6em 0 1em;
+  border: 1px solid var(--global-border-color);
+  border-radius: 8px;
+  background: var(--hr-card);
+  color: var(--global-text-color);
+  font: inherit;
+}
+.hr-gl {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.9em;
+}
+.hr-term {
+  background: var(--hr-card);
+  border: 1px solid var(--global-border-color);
+  border-top: 3px solid var(--hr-orange);
+  border-radius: 8px;
+  padding: 0.7em 0.9em;
+}
+.hr-term b {
+  display: block;
+  font-family: "Lora", Georgia, serif;
+  font-size: 1.05em;
+  color: var(--global-base-color);
+}
+.hr-term em {
+  display: block;
+  font-size: 0.8em;
+  color: var(--global-text-color-light);
+  margin-bottom: 0.35em;
+}
+.hr-term p {
+  margin: 0;
+  font-size: 0.88em;
+  line-height: 1.5;
+}
+@media screen and (max-width: 700px) {
+  .hr-gl { grid-template-columns: 1fr; }
+}
