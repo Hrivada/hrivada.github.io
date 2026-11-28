@@ -391,3 +391,9 @@ h1, h2, h3,
   .hr-m { grid-template-columns: 1fr 90px; }
   .hr-m em { grid-column: 1 / -1; }
 }
+
+/* Tarjetas de charlas y publicaciones: sin hueco de más al final */
+.archive__item-excerpt,
+.archive__item p:last-child {
+  margin-bottom: 0;
+}
