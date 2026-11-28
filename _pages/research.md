@@ -17,6 +17,8 @@ My doctoral research aims to develop a **low-cost workflow to design, optimise a
 <div class="hr-step"><b>3 · Manufacturing and validation</b><span>Printing on accessible desktop machines and checking with physical tests.</span></div>
 </div>
 
+**Download:** [Research statement (PDF, one page)](/files/Research_statement_Hector_Rivada.pdf) — based only on published work.
+
 ## What is already published
 
 **Systematic review (2026).** The first step was a PRISMA 2020 review of 60 studies (2017–2025) on polymers for personalised orthopaedic devices made by material extrusion, with veterinary applications in focus. Main conclusions:

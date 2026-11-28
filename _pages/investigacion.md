@@ -17,6 +17,8 @@ Mi tesis busca desarrollar un **flujo de trabajo de bajo coste para diseñar, op
 <div class="hr-step"><b>3 · Fabricación y validación</b><span>Imprimir en máquinas de sobremesa accesibles y comprobar con ensayos físicos.</span></div>
 </div>
 
+**Descarga:** [Research statement (PDF de una página, en inglés)](/files/Research_statement_Hector_Rivada.pdf), basada solo en lo ya publicado.
+
 ## Lo que ya está publicado
 
 **Revisión sistemática (2026).** El primer paso fue una revisión PRISMA 2020 de 60 estudios (2017–2025) sobre polímeros para dispositivos ortopédicos personalizados fabricados por extrusión de material, con la aplicación veterinaria como foco. Conclusiones principales:
