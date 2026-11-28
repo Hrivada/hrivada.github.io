@@ -3,6 +3,9 @@ permalink: /research/
 title: "Research"
 author_profile: true
 lang: en
+description: "Doctoral research on a low-cost workflow to design, optimise and validate personalised veterinary prostheses and orthoses made by FDM 3D printing: materials, finite element modelling and validation."
+alt_lang: es
+alt_lang_url: /es/investigacion/
 ---
 
 My doctoral research develops a **low-cost workflow to design, optimise and validate personalised veterinary prostheses and orthoses made by FDM 3D printing**. It is organised in three parts:

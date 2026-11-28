@@ -3,6 +3,9 @@ permalink: /es/investigacion/
 title: "Investigación"
 author_profile: true
 lang: es
+description: "Tesis sobre un flujo de trabajo de bajo coste para diseñar, optimizar y validar prótesis y órtesis veterinarias personalizadas por impresión 3D FDM: materiales, elementos finitos y validación."
+alt_lang: en
+alt_lang_url: /research/
 ---
 
 Mi tesis desarrolla un **flujo de trabajo de bajo coste para diseñar, optimizar y validar prótesis y órtesis veterinarias personalizadas fabricadas por impresión 3D FDM**. Tiene tres partes:

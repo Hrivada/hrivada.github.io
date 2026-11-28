@@ -10,6 +10,10 @@ header:
 redirect_from:
   - /about/
   - /about.html
+seo_title: "Héctor Rivada Rodríguez | Low-cost 3D-printed veterinary orthopaedics"
+description: "Forest and agricultural engineer and PhD student at the University of Santiago de Compostela. Low-cost FDM 3D printing and finite element analysis for personalised veterinary orthopaedic devices."
+alt_lang: es
+alt_lang_url: /es/
 ---
 
 *[Versión en español](/es/)* · *[CV (PDF)](/files/CV_Hector_Rivada_Rodriguez.pdf)*

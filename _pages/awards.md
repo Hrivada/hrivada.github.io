@@ -3,6 +3,9 @@ permalink: /awards/
 title: "Awards"
 author_profile: true
 lang: en
+description: "Awards of Héctor Rivada Rodríguez: best poster awards at the Campus Terra congresses (2024, 2026), Cámara de Comercio–Ence Award for Forest Innovation (2026) and IdeaLugo runner-up (2026)."
+alt_lang: es
+alt_lang_url: /es/premios/
 ---
 
 - **Nov 2026** — **Runner-up (accésit), IdeaLugo Award** (Fundación CEL, with *El Progreso*). Idea for using surplus *Eucalyptus globulus* wood from harvesting, from my undergraduate thesis. [News](https://www.elprogreso.es/lugo/ganador-premio-idealugo/202611240500002016138.html)

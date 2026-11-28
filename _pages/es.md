@@ -7,6 +7,10 @@ lang: es
 header:
   image: "banner-animado.webp"
   alt: "Banner animado con prótesis impresas en 3D para distintos animales"
+seo_title: "Héctor Rivada Rodríguez | Ortopedia veterinaria impresa en 3D de bajo coste"
+description: "Ingeniero forestal y agrícola y doctorando en la Universidade de Santiago de Compostela. Impresión 3D FDM de bajo coste y elementos finitos para dispositivos ortopédicos veterinarios personalizados."
+alt_lang: en
+alt_lang_url: /
 ---
 
 *[English version](/)* · *[CV (PDF, en inglés)](/files/CV_Hector_Rivada_Rodriguez.pdf)*
