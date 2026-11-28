@@ -29,6 +29,32 @@ Mi investigación desarrolla un flujo de trabajo de bajo coste para diseñar, op
 <a href="https://doi.org/10.5281/zenodo.23622670">Diapositivas · Zenodo · DOI</a>
 </div>
 
+## Por dónde empezar
+
+<div class="hr-paths" markdown="1">
+<div markdown="1">
+**Clínica veterinaria o centro de rehabilitación**
+
+- [Preguntas frecuentes](/es/recursos/preguntas/)
+- [¿Qué material para mi caso?](/es/recursos/selector/)
+- [Contacto](#colaboraciones)
+</div>
+<div markdown="1">
+**Estudiante o curiosidad**
+
+- [La revisión, sin tecnicismos](/es/recursos/resumen/)
+- [Glosario](/es/recursos/glosario/)
+- [Imprime tu propio juego de muestras](/es/recursos/imprime-tu-juego/)
+</div>
+<div markdown="1">
+**Investigación**
+
+- [La revisión en una página](/es/recursos/revision/)
+- [Estudios clave](/es/recursos/estudios-clave/)
+- [Cita mi trabajo](/es/recursos/citar/)
+</div>
+</div>
+
 ## Líneas de investigación
 
 - Impresión FDM a alta velocidad y caracterización mecánica de polímeros (PLA, PETG, TPU)

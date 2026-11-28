@@ -32,6 +32,32 @@ My research develops a low-cost workflow to design, optimise and validate person
 <a href="https://doi.org/10.5281/zenodo.23622670">Slides · Zenodo · DOI</a>
 </div>
 
+## Where to start
+
+<div class="hr-paths" markdown="1">
+<div markdown="1">
+**Veterinary clinic or rehabilitation centre**
+
+- [FAQ for clinics](/resources/faq/)
+- [Which material for my case?](/resources/selector/)
+- [Get in touch](#collaboration)
+</div>
+<div markdown="1">
+**Student or curious**
+
+- [The review in plain language](/resources/plain-language/)
+- [Glossary](/resources/glossary/)
+- [Print your own sample set](/resources/print-your-own/)
+</div>
+<div markdown="1">
+**Researcher**
+
+- [The review in one page](/resources/review-in-one-page/)
+- [Key studies](/resources/key-studies/)
+- [Cite my work](/resources/cite/)
+</div>
+</div>
+
 ## Research interests
 
 - High-speed FDM printing and mechanical characterisation of polymers

@@ -47,6 +47,16 @@ Rivada-Rodríguez, H., Rodríguez, J., Conde, A. (2026). Polymeric materials in 
 
 Rivada-Rodríguez, H., Conde-Fernández, A., Rodríguez, J. (2026). Touching 3D Printing: A Haptic and Interactive Format for Understanding the Influence of Manufacturing Parameters on Personalized Orthopedics [Poster]. Zenodo. [https://doi.org/10.5281/zenodo.23569034](https://doi.org/10.5281/zenodo.23569034)
 
+**Slides (oral communication)**
+
+Rivada-Rodríguez, H., Rodríguez, J., Conde-Fernández, A. (2026). Polymeric materials in additive manufacturing for personalised orthopaedics: A review on mechanical properties, process optimisation and validation (oral communication, Campus Terra 2026) [Slides]. Zenodo. [https://doi.org/10.5281/zenodo.23622670](https://doi.org/10.5281/zenodo.23622670)
+
+**Download all three citations**
+
+[BibTeX (.bib)](/files/citations-hector-rivada.bib){: .btn} [RIS (.ris)](/files/citations-hector-rivada.ris){: .btn}
+
+BibTeX works with LaTeX and Overleaf; RIS opens in Zotero, Mendeley, EndNote and Citavi. The review is the one to cite for the science; the poster and slides are open material on Zenodo.
+
 ## In the press
 
 - [Cámara de Comercio de Pontevedra: VI Cámara de Comercio–Ence Award for Forest Innovation](https://www.camarapvv.com/index.php?option=com_content&view=article&id=3146%3A2026-06-11-12-10-54&catid=1%3Anoticias&Itemid=125&lang=es) (news, Spanish)
