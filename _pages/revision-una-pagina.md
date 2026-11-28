@@ -14,9 +14,9 @@ Resumen visual de la revisión en acceso abierto: Rivada-Rodríguez, Rodríguez 
 ## Cómo se seleccionaron los estudios (PRISMA 2020)
 
 <div class="hr-flow" markdown="0">
-<div class="hr-step"><b>397 registros</b><span>Web of Science, Scopus, PubMed y Google Scholar (marzo de 2026), de 2017 a 2025.</span></div>
-<div class="hr-step"><b>245 cribados</b><span>Tras quitar 152 duplicados; 177 quedaron fuera por título y resumen.</span></div>
-<div class="hr-step"><b>68 buscados</b><span>Textos completos; 8 no se pudieron conseguir.</span></div>
+<div class="hr-step"><b>397 registros</b><span>Web of Science, Scopus, PubMed y Google Scholar (marzo de 2026), de 2017 a 2025.</span><svg class="hr-arr" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12h15M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+<div class="hr-step"><b>245 cribados</b><span>Tras quitar 152 duplicados; 177 quedaron fuera por título y resumen.</span><svg class="hr-arr" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12h15M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+<div class="hr-step"><b>68 buscados</b><span>Textos completos; 8 no se pudieron conseguir.</span><svg class="hr-arr" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12h15M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
 <div class="hr-step"><b>60 incluidos</b><span>Estudios primarios de la síntesis final.</span></div>
 </div>
 

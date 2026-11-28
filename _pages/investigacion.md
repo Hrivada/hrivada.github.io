@@ -12,8 +12,8 @@ alt_lang_url: /research/
 Mi tesis busca desarrollar un **flujo de trabajo de bajo coste para diseñar, optimizar y validar prótesis y órtesis veterinarias personalizadas fabricadas por impresión 3D FDM**. El plan actual tiene tres etapas y puede evolucionar a medida que avance el trabajo:
 
 <div class="hr-flow" markdown="0">
-<div class="hr-step"><b>1 · Materiales</b><span>Cómo influyen los parámetros de impresión y el polímero elegido en el comportamiento mecánico de las piezas.</span></div>
-<div class="hr-step"><b>2 · Modelización y FEA</b><span>Simular los dispositivos bajo carga para comparar diseños.</span></div>
+<div class="hr-step"><b>1 · Materiales</b><span>Cómo influyen los parámetros de impresión y el polímero elegido en el comportamiento mecánico de las piezas.</span><svg class="hr-arr" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12h15M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+<div class="hr-step"><b>2 · Modelización y FEA</b><span>Simular los dispositivos bajo carga para comparar diseños.</span><svg class="hr-arr" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12h15M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
 <div class="hr-step"><b>3 · Fabricación y validación</b><span>Imprimir en máquinas de sobremesa accesibles y comprobar con ensayos físicos.</span></div>
 </div>
 

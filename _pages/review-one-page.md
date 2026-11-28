@@ -14,9 +14,9 @@ A short visual summary of the open-access review: Rivada-Rodríguez, Rodríguez 
 ## How the studies were selected (PRISMA 2020)
 
 <div class="hr-flow" markdown="0">
-<div class="hr-step"><b>397 records</b><span>Web of Science, Scopus, PubMed and Google Scholar (March 2026), for 2017–2025.</span></div>
-<div class="hr-step"><b>245 screened</b><span>After removing 152 duplicates; 177 were left out at title and abstract.</span></div>
-<div class="hr-step"><b>68 sought</b><span>Full texts; 8 could not be retrieved.</span></div>
+<div class="hr-step"><b>397 records</b><span>Web of Science, Scopus, PubMed and Google Scholar (March 2026), for 2017–2025.</span><svg class="hr-arr" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12h15M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+<div class="hr-step"><b>245 screened</b><span>After removing 152 duplicates; 177 were left out at title and abstract.</span><svg class="hr-arr" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12h15M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+<div class="hr-step"><b>68 sought</b><span>Full texts; 8 could not be retrieved.</span><svg class="hr-arr" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12h15M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
 <div class="hr-step"><b>60 included</b><span>Primary studies in the final synthesis.</span></div>
 </div>
 
