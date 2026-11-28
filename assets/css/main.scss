@@ -457,3 +457,15 @@ h1, h2, h3,
 @media screen and (max-width: 700px) {
   .hr-gl { grid-template-columns: 1fr; }
 }
+
+/* Matriz de madurez de la evidencia */
+.hr-matrix-wrap { overflow-x: auto; margin: 1.2em 0 0.6em; }
+.hr-matrix { border-collapse: separate; border-spacing: 4px; width: 100%; font-size: 0.9em; }
+.hr-matrix th { text-align: left; font-weight: 600; padding: 0.5em 0.7em; }
+.hr-matrix thead th { font-size: 0.85em; color: var(--global-text-color-light); }
+.hr-matrix td { text-align: center; padding: 0.6em 0.5em; border-radius: 6px; font-weight: 500; border: 1px solid var(--global-border-color); }
+.hr-matrix td[data-l="high"] { background: rgba(242, 165, 65, 0.6); }
+.hr-matrix td[data-l="mod"] { background: rgba(242, 165, 65, 0.38); }
+.hr-matrix td[data-l="lowmod"] { background: rgba(242, 165, 65, 0.24); }
+.hr-matrix td[data-l="low"] { background: rgba(242, 165, 65, 0.12); }
+.hr-matrix td[data-l="none"] { background: transparent; color: var(--global-text-color-light); }
