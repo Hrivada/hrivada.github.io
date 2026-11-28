@@ -397,3 +397,25 @@ h1, h2, h3,
 .archive__item p:last-child {
   margin-bottom: 0;
 }
+
+/* Bloques de código (BibTeX) que sigan el tema claro u oscuro */
+.page__content div.highlighter-rouge,
+.page__content figure.highlight,
+.page__content pre,
+.page__content pre.highlight {
+  background: var(--hr-card) !important;
+  border: 1px solid var(--global-border-color);
+  border-radius: 8px;
+  color: var(--global-text-color) !important;
+}
+.page__content div.highlighter-rouge *,
+.page__content figure.highlight *,
+.page__content pre * {
+  background: transparent !important;
+  color: var(--global-text-color) !important;
+}
+.page__content pre {
+  padding: 0.8em 1em;
+  overflow-x: auto;
+  font-size: 0.85em;
+}
