@@ -14,17 +14,22 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Collect external URLs from the content
+        run: |
+          grep -rhoE 'https?://[^] )"<>`]+' _pages _publications _talks _data README.md CITATION.cff \
+            | grep -v '[{}]' | sed -E 's/[.,;:*]+$//' | sort -u > urls.txt
+          wc -l urls.txt
       - name: Check external links
         id: lychee
         uses: lycheeverse/lychee-action@v2
         with:
+          # 403 y 429 suelen ser bloqueos a robots (MDPI, prensa), no enlaces rotos
           args: >-
             --no-progress --max-retries 2 --timeout 30
-            --scheme https --scheme http
-            --accept 200,201,202,203,204,206,429
+            --accept "200..=299,403,429"
             --exclude "instagram\.com" --exclude "linkedin\.com" --exclude "researchgate\.net"
-            --exclude "scholar\.google\.com" --exclude "localhost"
-            "./_pages" "./_publications" "./_talks" "./_includes" "./README.md"
+            --exclude "scholar\.google\.com"
+            urls.txt
           fail: false
       - name: Open an issue if there are broken links
         if: steps.lychee.outputs.exit_code != 0
