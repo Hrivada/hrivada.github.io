@@ -4,6 +4,8 @@ main:
     url: /research/
   - title: "Publications"
     url: /publications/
+  - title: "Resources"
+    url: /resources/
   - title: "Talks"
     url: /talks/
   - title: "Awards"
@@ -17,6 +19,8 @@ main_es:
     url: /es/investigacion/
   - title: "Publicaciones"
     url: /publications/
+  - title: "Recursos"
+    url: /es/recursos/
   - title: "Pósteres y charlas"
     url: /talks/
   - title: "Premios"

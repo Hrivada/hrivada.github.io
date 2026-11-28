@@ -1,0 +1,51 @@
+---
+permalink: /es/recursos/citar/
+title: "Citar y dosier de prensa"
+author_profile: true
+lang: es
+description: "Cómo citar el trabajo de Héctor Rivada Rodríguez, con BibTeX, biografía corta y larga y una foto para eventos y prensa."
+alt_lang: en
+alt_lang_url: /resources/cite/
+---
+
+## Nombre
+
+**Héctor Rivada Rodríguez**. En publicaciones: **H. Rivada-Rodríguez**. ORCID: [0009-0007-9785-6022](https://orcid.org/0009-0007-9785-6022).
+
+## Biografía corta
+
+Ingeniero forestal y agrícola (máster en Ingeniería de Montes) y doctorando en la Universidade de Santiago de Compostela. Impresión 3D FDM de bajo coste para dispositivos ortopédicos veterinarios a medida: materiales, modelización por elementos finitos y validación. Miembro de BioMODEM (GI-1720).
+
+## Biografía larga
+
+Héctor Rivada Rodríguez es ingeniero forestal y agrícola (máster en Ingeniería de Montes) y doctorando en la Universidade de Santiago de Compostela (Campus Terra, Lugo), en el Programa de Doctorado en Ingeniería para el Desarrollo Rural y Civil. Es miembro del grupo de investigación BioMODEM (GI-1720) y colabora con el grupo AMGeo y el instituto iTERRA. Su investigación busca desarrollar un flujo de trabajo de bajo coste para diseñar, optimizar y validar dispositivos ortopédicos veterinarios personalizados fabricados por impresión 3D FDM. Es primer autor y autor de correspondencia de una revisión sistemática sobre materiales poliméricos en fabricación aditiva para ortopedia personalizada (*Materials Today Communications*, 2026) y ha recibido premios al mejor póster en los congresos Campus Terra (2024 y 2026), el Premio Cámara de Comercio–Ence a la Innovación Forestal (2026) y un accésit del Premio IdeaLugo (2026).
+
+## Foto
+
+[Descargar foto (600 × 600 px)](/images/foto-perfil-hrr.jpg). Por favor, citar como «Héctor Rivada Rodríguez».
+
+## Cómo citar
+
+**Revisión (acceso abierto)**
+
+Rivada-Rodríguez, H., Rodríguez, J., Conde, A. (2026). Polymeric materials in additive manufacturing for personalised orthopaedics: A review on mechanical properties, process optimisation and validation. *Materials Today Communications*, 57, 116294. [https://doi.org/10.1016/j.mtcomm.2026.116294](https://doi.org/10.1016/j.mtcomm.2026.116294)
+
+```bibtex
+@article{RivadaRodriguez2026,
+  author  = {Rivada-Rodríguez, H. and Rodríguez, J. and Conde, A.},
+  title   = {Polymeric materials in additive manufacturing for personalised orthopaedics: A review on mechanical properties, process optimisation and validation},
+  journal = {Materials Today Communications},
+  volume  = {57},
+  pages   = {116294},
+  year    = {2026},
+  doi     = {10.1016/j.mtcomm.2026.116294}
+}
+```
+
+**Póster**
+
+Rivada-Rodríguez, H., Conde-Fernández, A., Rodríguez, J. (2026). Touching 3D Printing: A Haptic and Interactive Format for Understanding the Influence of Manufacturing Parameters on Personalized Orthopedics [Póster]. Zenodo. [https://doi.org/10.5281/zenodo.23569034](https://doi.org/10.5281/zenodo.23569034)
+
+## Contacto
+
+hector.rivada@rai.usc.es

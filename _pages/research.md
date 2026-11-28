@@ -29,6 +29,16 @@ Open access: [Materials Today Communications 57, 116294](https://doi.org/10.1016
 
 **Hands-on poster (2026).** A poster with printed samples that lets visitors *touch* how orientation, layer height and infill change a part. It received a Best Poster Award at the II Campus Terra Congress. [Poster and files](/talks/2026-10-21-campus-terra-haptic-poster) (DOI 10.5281/zenodo.23569034).
 
+## Timeline
+
+<div class="hr-timeline" markdown="1">
+- **Feb 2026** — Start of the PhD (Doctoral Programme EDIUS, USC).
+- **Jul 2026** — Poster at the XIII Encontro da Mocidade Investigadora on polymers for external veterinary orthoses and prostheses.
+- **4 Oct 2026** — Systematic review published in *Materials Today Communications*.
+- **21 Oct 2026** — Hands-on poster and oral communication at the Campus Terra congress. Best Poster Award.
+- **22–24 Oct 2026** — Poster and presentation published with DOI on Zenodo.
+</div>
+
 Work in progress is not shown here until it is published.
 
 ## Collaboration

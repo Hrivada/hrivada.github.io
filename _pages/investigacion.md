@@ -29,6 +29,16 @@ Acceso abierto: [Materials Today Communications 57, 116294](https://doi.org/10.1
 
 **Póster háptico (2026).** Un póster con muestras impresas que permite *tocar* cómo cambian una pieza la orientación, la altura de capa y el relleno. Recibió un premio al mejor póster en el II Congreso Campus Terra. [Póster y archivos](/talks/2026-10-21-campus-terra-haptic-poster) (DOI 10.5281/zenodo.23569034).
 
+## Cronología
+
+<div class="hr-timeline" markdown="1">
+- **Feb. 2026** — Inicio del doctorado (Programa EDIUS, USC).
+- **Jul. 2026** — Póster en el XIII Encontro da Mocidade Investigadora sobre polímeros para órtesis y prótesis externas veterinarias.
+- **4 oct. 2026** — Revisión sistemática publicada en *Materials Today Communications*.
+- **21 oct. 2026** — Póster háptico y comunicación oral en el congreso Campus Terra. Premio al mejor póster.
+- **22–24 oct. 2026** — Póster y presentación publicados con DOI en Zenodo.
+</div>
+
 El trabajo en curso no se muestra aquí hasta que esté publicado.
 
 ## Colaboración
