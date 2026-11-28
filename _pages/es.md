@@ -22,6 +22,13 @@ Mi investigación desarrolla un flujo de trabajo de bajo coste para diseñar, op
 <div class="hr-stat"><strong>2</strong><span>trabajos con DOI en Zenodo</span></div>
 </div>
 
+<div class="hr-badges" markdown="0">
+<a href="https://orcid.org/0009-0007-9785-6022">ORCID 0009-0007-9785-6022</a>
+<a href="https://doi.org/10.1016/j.mtcomm.2026.116294">Revisión · acceso abierto · DOI</a>
+<a href="https://doi.org/10.5281/zenodo.23569034">Póster · Zenodo · DOI</a>
+<a href="https://doi.org/10.5281/zenodo.23622670">Diapositivas · Zenodo · DOI</a>
+</div>
+
 ## Líneas de investigación
 
 - Impresión FDM a alta velocidad y caracterización mecánica de polímeros (PLA, PETG, TPU)
@@ -42,3 +49,5 @@ Estoy abierto a colaborar con clínicas veterinarias, centros de rehabilitación
 - **Oct. 2026** — Revisión publicada en *Materials Today Communications*: [Polymeric materials in additive manufacturing for personalised orthopaedics](https://doi.org/10.1016/j.mtcomm.2026.116294) (acceso abierto).
 - **Jul. 2026** — Póster en el XIII Encontro da Mocidade Investigadora (Lugo) sobre polímeros de impresión 3D para órtesis y prótesis veterinarias.
 - **Jun. 2026** — **VI Premio Cámara de Comercio–Ence a la Innovación Forestal** (Emprendimiento y Talento Joven) por mi Trabajo Fin de Máster. Ver [Premios](/es/premios/).
+
+[Todas las novedades](/es/novedades/)

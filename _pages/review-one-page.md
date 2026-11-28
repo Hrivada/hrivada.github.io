@@ -44,6 +44,9 @@ The review rates the evidence for each material family at four levels. Most of w
 </div>
 
 
+
+**Download as an infographic** (1080×1350, for sharing): [PNG](/files/infographic-review-en.png) · [PDF](/files/infographic-review-en.pdf). CC BY 4.0.
+
 ---
 
 *Text on this page: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may reuse it with credit to Héctor Rivada Rodríguez. Third-party content cited here keeps its own rights.*

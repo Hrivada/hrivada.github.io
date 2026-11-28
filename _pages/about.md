@@ -25,6 +25,13 @@ My research develops a low-cost workflow to design, optimise and validate person
 <div class="hr-stat"><strong>2</strong><span>works with a DOI on Zenodo</span></div>
 </div>
 
+<div class="hr-badges" markdown="0">
+<a href="https://orcid.org/0009-0007-9785-6022">ORCID 0009-0007-9785-6022</a>
+<a href="https://doi.org/10.1016/j.mtcomm.2026.116294">Review · open access · DOI</a>
+<a href="https://doi.org/10.5281/zenodo.23569034">Poster · Zenodo · DOI</a>
+<a href="https://doi.org/10.5281/zenodo.23622670">Slides · Zenodo · DOI</a>
+</div>
+
 ## Research interests
 
 - High-speed FDM printing and mechanical characterisation of polymers
@@ -45,3 +52,5 @@ I am open to collaborations with veterinary clinics, rehabilitation centres and 
 - **Oct 2026** — Review published in *Materials Today Communications*: [Polymeric materials in additive manufacturing for personalised orthopaedics](https://doi.org/10.1016/j.mtcomm.2026.116294) (open access).
 - **Jul 2026** — Poster at the XIII Encontro da Mocidade Investigadora (Lugo) on 3D-printing polymers for veterinary orthoses and prostheses.
 - **Jun 2026** — **VI Cámara de Comercio–Ence Award for Forest Innovation** (Entrepreneurship and Young Talent) for my Master's thesis. See [Awards](/awards/).
+
+[All news](/news/)

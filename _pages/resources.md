@@ -14,6 +14,7 @@ Short, free resources built from the published literature on 3D-printed personal
 <div class="hr-cards" markdown="1">
 - [**The review in one page**](/resources/review-in-one-page/): selection flow, main findings and how mature the evidence is.
 - [**Materials guide**](/resources/materials/): PLA, PETG, ABS, TPU, polyamides, PEEK/PEI and carbon-fibre composites at a glance, with values reported in the review.
+- [**Material selector**](/resources/selector/): four questions and a qualitative orientation on which polymer to consider.
 - [**Printing-parameter explorer**](/resources/explorer/): an interactive sketch of how orientation, layer height and infill change a printed part (qualitative trends).
 - [**Notes**](/resources/notes/): short answers to practical questions, such as PLA or PETG for an orthosis.
 - [**Glossary (in Spanish)**](/es/recursos/glosario/): terms of 3D printing and biomechanics explained in plain Spanish.

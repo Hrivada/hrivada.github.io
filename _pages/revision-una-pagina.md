@@ -44,6 +44,9 @@ La revisión valora la evidencia de cada familia de materiales en cuatro niveles
 </div>
 
 
+
+**Descárgala como infografía** (1080×1350, para compartir): [PNG](/files/infographic-review-es.png) · [PDF](/files/infographic-review-es.pdf). CC BY 4.0.
+
 ---
 
 *Texto de esta página: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Puedes reutilizarlo citando a Héctor Rivada Rodríguez. Los contenidos de terceros citados aquí conservan sus derechos.*
