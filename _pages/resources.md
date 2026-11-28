@@ -16,4 +16,8 @@ Short, free resources built from the published literature on 3D-printed personal
 - [**Notes**](/resources/notes/): short answers to practical questions, such as PLA or PETG for an orthosis.
 - [**Glossary (in Spanish)**](/es/recursos/glosario/): terms of 3D printing and biomechanics explained in plain Spanish.
 - [**Cite and press kit**](/resources/cite/): how to cite the work, short and long bio, and a photo.
+- [**FAQ for veterinary clinics**](/resources/faq/): practical questions about materials, strength, skin contact, sterilisation and validation.
+- [**Testing standards guide**](/resources/standards/): which standard for which question (ISO 527, ASTM D638, ISO 10328, ISO 10993-5...).
+- [**Reading list**](/resources/reading/): ten papers to read first, with one line on why each matters.
+- **Checklist: what to report when printing a device** ([English](/files/checklist-printing-report-en.pdf) · [Spanish](/files/checklist-printing-report-es.pdf)): one-page PDF.
 </div>
