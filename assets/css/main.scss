@@ -476,3 +476,23 @@ html[data-theme="dark"] .hr-matrix td[data-l="high"] { background: rgba(242, 165
 html[data-theme="dark"] .hr-matrix td[data-l="mod"] { background: rgba(242, 165, 65, 0.28); }
 html[data-theme="dark"] .hr-matrix td[data-l="lowmod"] { background: rgba(242, 165, 65, 0.17); }
 html[data-theme="dark"] .hr-matrix td[data-l="low"] { background: rgba(242, 165, 65, 0.08); }
+
+/* Accesibilidad: enlace para saltar al contenido y foco visible con el teclado */
+.hr-skip {
+  position: absolute;
+  left: 0.5em;
+  top: -4em;
+  z-index: 1000;
+  padding: 0.6em 1em;
+  background: var(--global-base-color);
+  color: var(--global-bg-color);
+  border-radius: 0 0 6px 6px;
+  text-decoration: none;
+  font-weight: 600;
+}
+.hr-skip:focus { top: 0; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible,
+[role="button"]:focus-visible, [tabindex]:focus-visible {
+  outline: 3px solid var(--hr-orange-dark);
+  outline-offset: 2px;
+}

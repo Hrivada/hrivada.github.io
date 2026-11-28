@@ -3,4 +3,14 @@
 <!-- Support for MathJax -->
 <script id="MathJax-script" defer src="https://cdn.jsdelivr.net/npm/mathjax@4.0.0/tex-mml-chtml.js"></script>
 
+<!-- Cambio de tema con teclado (Enter o espacio) -->
+<script>
+  (function () {
+    var a = document.querySelector("#theme-toggle a");
+    if (!a) return;
+    a.addEventListener("keydown", function (e) {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); a.click(); }
+    });
+  })();
+</script>
 <!-- end custom footer snippets -->
