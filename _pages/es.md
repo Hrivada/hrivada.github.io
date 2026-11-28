@@ -22,6 +22,8 @@ Mi investigación desarrolla un flujo de trabajo de bajo coste para diseñar, op
 - Prótesis y órtesis a medida para animales: diseño, fabricación y validación
 - Escaneado 3D y flujos digitales del paciente al dispositivo impreso
 
+Más sobre la tesis y lo ya publicado: [Investigación](/es/investigacion/).
+
 ## Colaboraciones
 
 Estoy abierto a colaborar con clínicas veterinarias, centros de rehabilitación y centros de recuperación de fauna interesados en dispositivos ortopédicos a medida impresos en 3D. Puedes escribirme a **hector.rivada@rai.usc.es**

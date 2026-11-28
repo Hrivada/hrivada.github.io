@@ -1,0 +1,31 @@
+---
+permalink: /es/investigacion/
+title: "Investigación"
+author_profile: true
+lang: es
+---
+
+Mi tesis desarrolla un **flujo de trabajo de bajo coste para diseñar, optimizar y validar prótesis y órtesis veterinarias personalizadas fabricadas por impresión 3D FDM**. Tiene tres partes:
+
+1. **Caracterización de materiales:** cómo los parámetros de impresión (orientación, altura de capa, relleno, temperatura) y el polímero elegido determinan el comportamiento mecánico de las piezas impresas.
+2. **Modelización y elementos finitos:** simulación de los dispositivos bajo carga, para comparar diseños y optimizarlos antes de imprimir.
+3. **Fabricación y validación:** imprimir los dispositivos en máquinas de sobremesa accesibles y comprobar que funcionan, con ensayos físicos como referencia.
+
+## Lo que ya está publicado
+
+**Revisión sistemática (2026).** El primer paso fue una revisión PRISMA 2020 de 60 estudios (2017–2025) sobre polímeros para dispositivos ortopédicos personalizados fabricados por extrusión de material, con la aplicación veterinaria como foco. Conclusiones principales:
+
+- El PLA y el PETG son viables en dispositivos externos si se eligen bien los parámetros; con cargas mayores hacen falta polímeros de altas prestaciones (PEEK, PEI) o fibra de carbono continua.
+- El punto débil de las piezas extruidas es la unión entre capas (delaminación en el eje Z); el posprocesado ayuda, pero cada tratamiento tiene contrapartidas.
+- Los ensayos estáticos sobre probetas no predicen la fatiga ni el comportamiento con cargas multiaxiales reales. La simulación sirve para comparar diseños, pero necesita validación física.
+- La literatura omite a menudo los parámetros necesarios para reproducir los resultados, por lo que la revisión propone un conjunto mínimo de datos que informar.
+
+Acceso abierto: [Materials Today Communications 57, 116294](https://doi.org/10.1016/j.mtcomm.2026.116294).
+
+**Póster háptico (2026).** Un póster con muestras impresas que permite *tocar* cómo cambian una pieza la orientación, la altura de capa y el relleno. Recibió un premio al mejor póster en el II Congreso Campus Terra. [Póster y archivos](/talks/2026-10-21-campus-terra-haptic-poster) (DOI 10.5281/zenodo.23569034).
+
+El trabajo en curso no se muestra aquí hasta que esté publicado.
+
+## Colaboración
+
+Estoy abierto a colaborar con clínicas veterinarias, centros de rehabilitación y de recuperación de fauna: **hector.rivada@rai.usc.es**

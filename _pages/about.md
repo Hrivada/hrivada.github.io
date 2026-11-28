@@ -25,6 +25,8 @@ My research develops a low-cost workflow to design, optimise and validate person
 - Custom prostheses and orthoses for animals: design, fabrication and validation
 - 3D scanning and digital workflows from patient to printed device
 
+More about the thesis and what is already published: [Research](/research/).
+
 ## Collaboration
 
 I am open to collaborations with veterinary clinics, rehabilitation centres and wildlife recovery centres interested in custom 3D-printed orthopaedic devices. Feel free to get in touch: **hector.rivada@rai.usc.es**

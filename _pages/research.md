@@ -1,0 +1,31 @@
+---
+permalink: /research/
+title: "Research"
+author_profile: true
+lang: en
+---
+
+My doctoral research develops a **low-cost workflow to design, optimise and validate personalised veterinary prostheses and orthoses made by FDM 3D printing**. It is organised in three parts:
+
+1. **Material characterisation:** how printing parameters (orientation, layer height, infill, temperature) and the choice of polymer govern the mechanical behaviour of printed parts.
+2. **Modelling and finite element analysis:** simulation of the devices under load, used to compare designs and to optimise them before printing.
+3. **Manufacturing and validation:** printing the devices on accessible desktop machines and checking that they work, with physical tests as the reference.
+
+## What is already published
+
+**Systematic review (2026).** The first step was a PRISMA 2020 review of 60 studies (2017–2025) on polymers for personalised orthopaedic devices made by material extrusion, with veterinary applications in focus. Main conclusions:
+
+- PLA and PETG are viable for external devices when the printing parameters are chosen carefully; applications with higher loads need high-performance polymers (PEEK, PEI) or continuous carbon fibre.
+- The weak point of extruded parts is the bond between layers (Z-axis delamination); post-processing helps, but each treatment has trade-offs.
+- Static tests on coupons do not predict fatigue life or behaviour under realistic multiaxial loads. Simulation is useful for comparing designs, but it needs physical validation.
+- The literature often omits the process parameters needed to reproduce results, so the review proposes a minimum set of data to report.
+
+Open access: [Materials Today Communications 57, 116294](https://doi.org/10.1016/j.mtcomm.2026.116294).
+
+**Hands-on poster (2026).** A poster with printed samples that lets visitors *touch* how orientation, layer height and infill change a part. It received a Best Poster Award at the II Campus Terra Congress. [Poster and files](/talks/2026-10-21-campus-terra-haptic-poster) (DOI 10.5281/zenodo.23569034).
+
+Work in progress is not shown here until it is published.
+
+## Collaboration
+
+I am open to collaborations with veterinary clinics, rehabilitation centres and wildlife recovery centres: **hector.rivada@rai.usc.es**

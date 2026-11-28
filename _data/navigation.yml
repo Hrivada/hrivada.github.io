@@ -1,5 +1,7 @@
 # main links
 main:
+  - title: "Research"
+    url: /research/
   - title: "Publications"
     url: /publications/
   - title: "Talks"
@@ -11,6 +13,8 @@ main:
 
 # menú de la versión en español
 main_es:
+  - title: "Investigación"
+    url: /es/investigacion/
   - title: "Publicaciones"
     url: /publications/
   - title: "Pósteres y charlas"
