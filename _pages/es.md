@@ -28,6 +28,7 @@ Estoy abierto a colaborar con clínicas veterinarias, centros de rehabilitación
 
 ## Novedades
 
+- **Nov. 2026** — **Accésit en el Premio IdeaLugo** por una idea de aprovechamiento de madera sobrante de eucalipto, del Trabajo Fin de Grado. Ver [Premios](/es/premios/).
 - **Oct. 2026** — **Premio al mejor póster** en el II Congreso Ibérico de Mocidade Investigadora Campus Terra (Lugo) por el póster háptico impreso en 3D [*Touching 3D Printing*](/talks/2026-10-21-campus-terra-haptic-poster).
 - **Oct. 2026** — Revisión publicada en *Materials Today Communications*: [Polymeric materials in additive manufacturing for personalised orthopaedics](https://doi.org/10.1016/j.mtcomm.2026.116294) (acceso abierto).
 - **Jul. 2026** — Póster en el XIII Encontro da Mocidade Investigadora (Lugo) sobre polímeros de impresión 3D para órtesis y prótesis veterinarias.
