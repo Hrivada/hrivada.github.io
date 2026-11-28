@@ -1,4 +1,5 @@
 ---
+share_image: share/citar.jpg
 permalink: /es/recursos/citar/
 title: "Citar y dosier de prensa"
 author_profile: true

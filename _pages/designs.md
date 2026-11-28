@@ -1,4 +1,5 @@
 ---
+share_image: share/designs.jpg
 permalink: /resources/designs/
 title: "Designs and data"
 author_profile: true

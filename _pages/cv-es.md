@@ -1,4 +1,5 @@
 ---
+share_image: share/cv-es.jpg
 permalink: /es/cv/
 title: "CV"
 author_profile: true

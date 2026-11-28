@@ -1,4 +1,5 @@
 ---
+share_image: share/recursos.jpg
 permalink: /es/recursos/
 title: "Recursos"
 author_profile: true

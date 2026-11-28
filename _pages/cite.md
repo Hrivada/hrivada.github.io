@@ -1,4 +1,5 @@
 ---
+share_image: share/cite.jpg
 permalink: /resources/cite/
 title: "Cite and press kit"
 author_profile: true

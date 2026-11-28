@@ -496,3 +496,16 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   outline: 3px solid var(--hr-orange-dark);
   outline-offset: 2px;
 }
+
+/* Impresión: páginas limpias (CV y recursos) */
+@media print {
+  .masthead, .page__footer, .sidebar, .hr-skip, #theme-toggle, model-viewer, .breadcrumbs { display: none !important; }
+  body { background: #fff !important; color: #000 !important; font-size: 11pt; }
+  #main { margin: 0 !important; padding: 0 !important; max-width: none !important; }
+  .page { width: 100% !important; float: none !important; padding: 0 !important; margin: 0 !important; }
+  .page__content a { color: #000 !important; text-decoration: underline; }
+  .page__content a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 8.5pt; word-break: break-all; }
+  .page__content h2, .page__content h3 { break-after: avoid; }
+  .page__content li, .hr-step, .hr-matrix tr { break-inside: avoid; }
+  .hr-matrix td { background: #fff !important; border: 1px solid #999 !important; }
+}

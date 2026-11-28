@@ -1,4 +1,5 @@
 ---
+share_image: share/review.jpg
 permalink: /resources/review-in-one-page/
 title: "The review in one page"
 author_profile: true

@@ -1,4 +1,5 @@
 ---
+share_image: share/awards.jpg
 permalink: /awards/
 title: "Awards"
 author_profile: true

@@ -1,4 +1,5 @@
 ---
+share_image: share/disenos.jpg
 permalink: /es/recursos/disenos/
 title: "Diseños y datos"
 author_profile: true

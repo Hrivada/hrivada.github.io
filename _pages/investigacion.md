@@ -1,4 +1,5 @@
 ---
+share_image: share/investigacion.jpg
 permalink: /es/investigacion/
 title: "Investigación"
 author_profile: true

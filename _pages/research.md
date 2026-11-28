@@ -1,4 +1,5 @@
 ---
+share_image: share/research.jpg
 permalink: /research/
 title: "Research"
 author_profile: true

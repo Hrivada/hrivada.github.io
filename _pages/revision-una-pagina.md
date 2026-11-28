@@ -1,4 +1,5 @@
 ---
+share_image: share/revision.jpg
 permalink: /es/recursos/revision/
 title: "La revisión en una página"
 author_profile: true
