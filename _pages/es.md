@@ -19,6 +19,12 @@ Soy ingeniero forestal y agrícola (máster en Ingeniería de Montes) y doctoran
 
 Mi investigación desarrolla un flujo de trabajo de bajo coste para diseñar, optimizar y validar dispositivos ortopédicos veterinarios personalizados fabricados mediante impresión 3D FDM.
 
+<div class="hr-stats" markdown="0">
+<div class="hr-stat"><strong>1</strong><span>revisión en acceso abierto (2026)</span></div>
+<div class="hr-stat"><strong>4</strong><span>premios (2024–2026)</span></div>
+<div class="hr-stat"><strong>2</strong><span>trabajos con DOI en Zenodo</span></div>
+</div>
+
 ## Líneas de investigación
 
 - Impresión FDM a alta velocidad y caracterización mecánica de polímeros (PLA, PETG, TPU)

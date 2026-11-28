@@ -22,6 +22,12 @@ I am a forest and agricultural engineer (MSc in Forest Engineering) and a PhD st
 
 My research develops a low-cost workflow to design, optimise and validate personalised veterinary orthopaedic devices made by FDM 3D printing.
 
+<div class="hr-stats" markdown="0">
+<div class="hr-stat"><strong>1</strong><span>open-access review (2026)</span></div>
+<div class="hr-stat"><strong>4</strong><span>awards (2024–2026)</span></div>
+<div class="hr-stat"><strong>2</strong><span>works with a DOI on Zenodo</span></div>
+</div>
+
 ## Research interests
 
 - High-speed FDM printing and mechanical characterisation of polymers

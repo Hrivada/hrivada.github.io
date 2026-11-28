@@ -10,9 +10,11 @@ alt_lang_url: /es/investigacion/
 
 My doctoral research develops a **low-cost workflow to design, optimise and validate personalised veterinary prostheses and orthoses made by FDM 3D printing**. It is organised in three parts:
 
-1. **Material characterisation:** how printing parameters (orientation, layer height, infill, temperature) and the choice of polymer govern the mechanical behaviour of printed parts.
-2. **Modelling and finite element analysis:** simulation of the devices under load, used to compare designs and to optimise them before printing.
-3. **Manufacturing and validation:** printing the devices on accessible desktop machines and checking that they work, with physical tests as the reference.
+<div class="hr-flow" markdown="0">
+<div class="hr-step"><b>1 · Materials</b><span>How printing parameters and the polymer govern the mechanical behaviour of printed parts.</span></div>
+<div class="hr-step"><b>2 · Modelling and FEA</b><span>Simulating devices under load to compare and optimise designs before printing.</span></div>
+<div class="hr-step"><b>3 · Manufacturing and validation</b><span>Printing on accessible desktop machines and checking with physical tests.</span></div>
+</div>
 
 ## What is already published
 

@@ -204,3 +204,99 @@ h1, h2, h3,
     content: url("/images/banner-estatico.png");
   }
 }
+
+
+/* Datos rápidos de la portada */
+.hr-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.9em;
+  margin: 1.6em 0 0.4em;
+}
+.hr-stat {
+  background: var(--hr-card);
+  border: 1px solid var(--global-border-color);
+  border-top: 3px solid var(--hr-orange);
+  border-radius: 8px;
+  padding: 0.8em 0.6em;
+  text-align: center;
+  line-height: 1.3;
+}
+.hr-stat strong {
+  display: block;
+  font-family: "Lora", Georgia, serif;
+  font-size: 1.9em;
+  color: var(--hr-orange-dark);
+}
+.hr-stat span {
+  font-size: 0.85em;
+  color: var(--global-text-color-light);
+}
+
+/* Premios como tarjetas */
+.hr-cards ul {
+  list-style: none;
+  margin: 1em 0;
+  padding: 0;
+}
+.hr-cards li {
+  background: var(--hr-card);
+  border: 1px solid var(--global-border-color);
+  border-left: 4px solid var(--hr-orange);
+  border-radius: 8px;
+  padding: 0.9em 1.2em;
+  margin-bottom: 1em;
+}
+.hr-cards li p {
+  margin: 0;
+}
+
+/* Las tres partes de la tesis */
+.hr-flow {
+  display: flex;
+  align-items: stretch;
+  gap: 2.2em;
+  margin: 1.4em 0;
+}
+.hr-step {
+  position: relative;
+  flex: 1;
+  background: var(--hr-card);
+  border: 1px solid var(--global-border-color);
+  border-top: 3px solid var(--hr-orange);
+  border-radius: 8px;
+  padding: 0.8em 1em;
+  line-height: 1.45;
+}
+.hr-step b {
+  display: block;
+  font-family: "Lora", Georgia, serif;
+  color: var(--global-base-color);
+  margin-bottom: 0.25em;
+}
+.hr-step span {
+  font-size: 0.9em;
+  color: var(--global-text-color-light);
+}
+.hr-step:not(:last-child)::after {
+  content: "\2192";
+  position: absolute;
+  right: -1.7em;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.4em;
+  color: var(--hr-orange-dark);
+}
+@media screen and (max-width: 700px) {
+  .hr-stats { gap: 0.5em; }
+  .hr-stat strong { font-size: 1.5em; }
+  .hr-flow { flex-direction: column; gap: 1.8em; }
+  .hr-step:not(:last-child)::after {
+    content: "\2193";
+    right: auto;
+    left: 50%;
+    top: auto;
+    bottom: -1.6em;
+    transform: translateX(-50%);
+  }
+}
