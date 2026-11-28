@@ -25,7 +25,7 @@ A 3D-printed, touchable poster that lets visitors feel how manufacturing paramet
 
 Poster, README with printing parameters, photos and STL files: [doi:10.5281/zenodo.23569034](https://doi.org/10.5281/zenodo.23569034) (CC BY 4.0).
 
-<model-viewer src="/images/piezas-poster-haptico-v2.glb" alt="3D models of the haptic poster pieces" camera-controls touch-action="pan-y" auto-rotate auto-rotate-delay="2000" rotation-per-second="10deg" camera-orbit="0deg 55deg auto" field-of-view="25deg" tone-mapping="neutral" exposure="0.95" shadow-intensity="0.8" style="width:100%; height:440px; background:var(--hr-card); border-radius:8px;"></model-viewer>
+<model-viewer loading="lazy" src="/images/piezas-poster-haptico-v2.glb" alt="3D models of the haptic poster pieces" camera-controls touch-action="pan-y" auto-rotate auto-rotate-delay="2000" rotation-per-second="10deg" camera-orbit="0deg 55deg auto" field-of-view="25deg" tone-mapping="neutral" exposure="0.95" shadow-intensity="0.8" style="width:100%; height:440px; background:var(--hr-card); border-radius:8px;"></model-viewer>
 
 *Drag to rotate, scroll or pinch to zoom.*
 

@@ -538,3 +538,9 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .hr-res .c p { margin: 0.3em 0; font-size: 0.92em; }
 .hr-res .k { font-size: 0.75em; text-transform: uppercase; letter-spacing: 0.06em; color: var(--global-text-color-light); }
 .hr-sel-notes { font-size: 0.92em; }
+
+/* Buscador interno */
+.hr-search-out { list-style: none; margin: 1em 0 0; padding: 0; }
+.hr-search-out li { margin: 0 0 0.9em; padding: 0.7em 1em; background: var(--hr-card); border: 1px solid var(--global-border-color); border-radius: 8px; }
+.hr-search-out a { font-family: "Lora", Georgia, serif; font-weight: 600; }
+.hr-search-out p { margin: 0.25em 0 0; font-size: 0.9em; color: var(--global-text-color-light); }

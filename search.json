@@ -1,0 +1,8 @@
+---
+layout: null
+sitemap: false
+---
+[
+{% assign first = true %}{% for p in site.pages %}{% if p.title and p.permalink and p.permalink != '/404.html' and p.permalink != '/sitemap/' and p.permalink != '/search/' and p.permalink != '/es/buscar/' %}{% unless first %},
+{% endunless %}{% assign first = false %}{"t":{{ p.title | strip_html | jsonify }},"u":{{ p.permalink | jsonify }},"d":{{ p.description | default: "" | strip_html | jsonify }},"l":{{ p.lang | default: "" | jsonify }}}{% endif %}{% endfor %}
+]

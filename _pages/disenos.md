@@ -15,7 +15,7 @@ Las muestras impresas del póster *Touching 3D printing* están publicadas en ab
 
 ## Vista 3D
 
-<model-viewer src="/images/piezas-poster-haptico-v2.glb" alt="Modelos 3D de las 12 muestras impresas del póster háptico" camera-controls touch-action="pan-y" auto-rotate auto-rotate-delay="2000" rotation-per-second="10deg" camera-orbit="0deg 55deg auto" field-of-view="25deg" tone-mapping="neutral" exposure="0.95" shadow-intensity="0.8" style="width:100%; height:440px; background:var(--hr-card); border-radius:8px;"></model-viewer>
+<model-viewer loading="lazy" src="/images/piezas-poster-haptico-v2.glb" alt="Modelos 3D de las 12 muestras impresas del póster háptico" camera-controls touch-action="pan-y" auto-rotate auto-rotate-delay="2000" rotation-per-second="10deg" camera-orbit="0deg 55deg auto" field-of-view="25deg" tone-mapping="neutral" exposure="0.95" shadow-intensity="0.8" style="width:100%; height:440px; background:var(--hr-card); border-radius:8px;"></model-viewer>
 
 *Arrastra para girar; con la rueda o pellizcando, acercas. Esta copia es solo para ver; los STL originales están en Zenodo.*
 

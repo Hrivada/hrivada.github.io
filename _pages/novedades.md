@@ -9,6 +9,8 @@ alt_lang: en
 alt_lang_url: /news/
 ---
 
+Suscripción: [canal Atom](/es/novedades.xml) (para lectores como Feedly).
+
 <div class="hr-timeline" markdown="1">
 ## 2026
 

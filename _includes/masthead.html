@@ -19,6 +19,9 @@
               <a href="{{ domain }}{{ link.url }}">{{ link.title }}</a>
             </li>
           {% endfor %}
+          <li class="masthead__menu-item persist tail">
+            <a href="{% if page.lang == "es" %}/es/buscar/{% else %}/search/{% endif %}" aria-label="{% if page.lang == "es" %}Buscar en la web{% else %}Search the site{% endif %}"><i class="fa-solid fa-magnifying-glass" aria-hidden="true" title="{% if page.lang == "es" %}Buscar{% else %}Search{% endif %}"></i></a>
+          </li>
           <li id="theme-toggle" class="masthead__menu-item persist tail">
             <a role="button" tabindex="0" aria-label="{% if page.lang == "es" %}Cambiar entre modo claro y oscuro{% else %}Switch between light and dark mode{% endif %}"><i id="theme-icon" class="fa-solid fa-sun" aria-hidden="true" title="toggle theme"></i></a>
           </li>

@@ -3,6 +3,8 @@ permalink: /es/recursos/glosario/
 title: "Glosario"
 author_profile: true
 lang: es
+alt_lang: en
+alt_lang_url: /resources/glossary/
 description: "Glosario en español de impresión 3D FDM y biomecánica aplicada a prótesis y órtesis: anisotropía, delaminación, relleno, elementos finitos, fatiga y más."
 ---
 Términos que aparecen al hablar de impresión 3D y ortopedia, explicados en español claro. Debajo de cada término, su nombre en inglés tal como aparece en la literatura. Usa el buscador para encontrar uno rápido.

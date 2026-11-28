@@ -13,16 +13,18 @@ Recursos breves y gratuitos construidos a partir de la literatura publicada sobr
 
 <div class="hr-cards" markdown="1">
 - [**La revisión en una página**](/es/recursos/revision/): flujo de selección, hallazgos principales y madurez de la evidencia.
+- [**La revisión, sin tecnicismos**](/es/recursos/resumen/): un resumen sin jerga para clínicas, asociaciones y personas curiosas.
 - [**Guía de materiales**](/es/recursos/materiales/): PLA, PETG, ABS, TPU, poliamidas, PEEK/PEI y composites de fibra de carbono de un vistazo, con los valores recogidos en la revisión.
 - [**Selector de material**](/es/recursos/selector/): cuatro preguntas y una orientación cualitativa sobre qué polímero considerar.
 - [**Explorador de parámetros de impresión**](/es/recursos/explorador/): un esquema interactivo de cómo cambian una pieza la orientación, la altura de capa y el relleno (tendencias cualitativas).
 - [**Notas**](/es/recursos/notas/): respuestas breves a preguntas prácticas, como PLA o PETG para una órtesis.
-- [**Glosario**](/es/recursos/glosario/): términos de impresión 3D y biomecánica explicados en español claro.
+- [**Glosario**](/es/recursos/glosario/): términos de impresión 3D y biomecánica explicados en español claro (también [en inglés](/resources/glossary/)).
 - [**Citar y dosier de prensa**](/es/recursos/citar/): cómo citar el trabajo, biografía corta y larga, y una foto.
 - [**Preguntas frecuentes para clínicas veterinarias**](/es/recursos/preguntas/): preguntas prácticas sobre materiales, resistencia, contacto con la piel, esterilización y validación.
 - [**Guía de normas de ensayo**](/es/recursos/normas/): qué norma para qué pregunta (ISO 527, ASTM D638, ISO 10328, ISO 10993-5...).
 - [**Lecturas recomendadas**](/es/recursos/lecturas/): diez trabajos para leer primero, con una línea de por qué importa cada uno.
 - [**Diseños y datos**](/es/recursos/disenos/): los 12 modelos STL y los parámetros reales de impresión del póster háptico, en abierto en Zenodo.
+- [**Imprime tu propio juego de muestras**](/es/recursos/imprime-tu-juego/): cómo imprimir y comparar las muestras abiertas.
 - **Lista de comprobación: qué anotar al imprimir un dispositivo** ([inglés](/files/checklist-printing-report-en.pdf) · [español](/files/checklist-printing-report-es.pdf)): PDF de una página.
 </div>
 

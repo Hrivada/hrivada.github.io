@@ -23,7 +23,16 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:wght@500;600;700&display=swap" rel="stylesheet">
 <!-- Visor 3D -->
-<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
+<!-- (solo se descarga en las páginas que lo usan, para acelerar el resto) -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  if (!document.querySelector("model-viewer")) return;
+  var s = document.createElement("script");
+  s.type = "module";
+  s.src = "https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js";
+  document.head.appendChild(s);
+});
+</script>
 <!-- Metadatos de cita y datos estructurados de publicaciones y trabajos con DOI -->
 {% if page.collection == 'publications' and page.doi %}
 <meta name="citation_title" content="{{ page.title | escape }}">
