@@ -33,3 +33,7 @@ Guía rápida de los polímeros más usados en dispositivos ortopédicos persona
 La mayoría de los estudios son de ortopedia humana. El trabajo veterinario es escaso, así que esta guía sirve para decidir qué ensayar, no para sustituir el ensayo del dispositivo que se va a usar.
 
 Fuente: Rivada-Rodríguez H., Rodríguez J., Conde A. (2026). *Materials Today Communications* 57, 116294. [doi:10.1016/j.mtcomm.2026.116294](https://doi.org/10.1016/j.mtcomm.2026.116294)
+
+---
+
+*Texto de esta página: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Puedes reutilizarlo citando a Héctor Rivada Rodríguez. Los contenidos de terceros citados aquí conservan sus derechos.*

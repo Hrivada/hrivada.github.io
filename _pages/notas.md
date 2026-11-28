@@ -87,3 +87,7 @@ Fuente: [revisión sistemática](https://doi.org/10.1016/j.mtcomm.2026.116294) (
 - En piezas que soportan carga, la integridad estructural debe ir antes que el ahorro de tiempo o de energía.
 
 **Para llevarte:** empieza por el punto medio y decide con un ensayo, no con una regla.
+
+---
+
+*Texto de esta página: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Puedes reutilizarlo citando a Héctor Rivada Rodríguez. Los contenidos de terceros citados aquí conservan sus derechos.*

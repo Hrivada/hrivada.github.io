@@ -45,3 +45,7 @@ Términos que aparecen al hablar de impresión 3D y ortopedia, explicados en esp
 <div class="hr-term"><b>Trazabilidad</b><em>traceability</em><p>Poder reconstruir qué material, lote y parámetros se usaron en una pieza. Sin ella, los resultados no se pueden reproducir.</p></div>
 </div>
 <script src="/assets/js/glossary.js" defer></script>
+
+---
+
+*Texto de esta página: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Puedes reutilizarlo citando a Héctor Rivada Rodríguez. Los contenidos de terceros citados aquí conservan sus derechos.*

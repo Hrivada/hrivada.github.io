@@ -14,3 +14,7 @@ Mueve los controles y mira cómo los parámetros principales cambian una barra i
 <script src="/assets/js/explorer.js" defer></script>
 
 Fuente de las tendencias: [revisión sistemática](https://doi.org/10.1016/j.mtcomm.2026.116294) (acceso abierto). Mira también la [guía de materiales](/es/recursos/materiales/) y el [glosario](/es/recursos/glosario/).
+
+---
+
+*Texto de esta página: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Puedes reutilizarlo citando a Héctor Rivada Rodríguez. Los contenidos de terceros citados aquí conservan sus derechos.*

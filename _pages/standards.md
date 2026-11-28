@@ -28,3 +28,7 @@ Which test, for which question? The standards that appear most often in the lite
 Check the current edition of each standard before using it. This page is a guide to what the literature uses, not a compliance checklist.
 
 Source: [systematic review](https://doi.org/10.1016/j.mtcomm.2026.116294) (open access).
+
+---
+
+*Text on this page: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may reuse it with credit to Héctor Rivada Rodríguez. Third-party content cited here keeps its own rights.*

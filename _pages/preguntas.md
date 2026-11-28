@@ -45,3 +45,7 @@ Material y lote, temperaturas de impresión, velocidad, altura de capa, relleno,
 ## ¿Preguntas?
 
 hector.rivada@rai.usc.es
+
+---
+
+*Texto de esta página: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Puedes reutilizarlo citando a Héctor Rivada Rodríguez. Los contenidos de terceros citados aquí conservan sus derechos.*

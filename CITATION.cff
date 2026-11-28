@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the article below."
+title: "Academic website of Héctor Rivada Rodríguez"
+authors:
+  - family-names: "Rivada Rodríguez"
+    given-names: "Héctor"
+    orcid: "https://orcid.org/0009-0007-9785-6022"
+    affiliation: "Universidade de Santiago de Compostela"
+license: CC-BY-4.0
+url: "https://hrivada.github.io"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Rivada-Rodríguez"
+      given-names: "H."
+    - family-names: "Rodríguez"
+      given-names: "J."
+    - family-names: "Conde"
+      given-names: "A."
+  title: "Polymeric materials in additive manufacturing for personalised orthopaedics: A review on mechanical properties, process optimisation and validation"
+  journal: "Materials Today Communications"
+  volume: 57
+  start: 116294
+  year: 2026
+  doi: "10.1016/j.mtcomm.2026.116294"

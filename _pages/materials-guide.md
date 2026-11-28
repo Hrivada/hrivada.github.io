@@ -33,3 +33,7 @@ A quick guide to the polymers most used for personalised orthopaedic devices mad
 Most of the studies are in human orthopaedics. Veterinary work is limited, so this guide is a starting point to choose what to test, not a substitute for testing the device you will actually use.
 
 Source: Rivada-Rodríguez H., Rodríguez J., Conde A. (2026). *Materials Today Communications* 57, 116294. [doi:10.1016/j.mtcomm.2026.116294](https://doi.org/10.1016/j.mtcomm.2026.116294)
+
+---
+
+*Text on this page: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may reuse it with credit to Héctor Rivada Rodríguez. Third-party content cited here keeps its own rights.*

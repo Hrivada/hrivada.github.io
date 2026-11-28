@@ -19,5 +19,10 @@ Recursos breves y gratuitos construidos a partir de la literatura publicada sobr
 - [**Preguntas frecuentes para clínicas veterinarias**](/es/recursos/preguntas/): preguntas prácticas sobre materiales, resistencia, contacto con la piel, esterilización y validación.
 - [**Guía de normas de ensayo**](/es/recursos/normas/): qué norma para qué pregunta (ISO 527, ASTM D638, ISO 10328, ISO 10993-5...).
 - [**Lecturas recomendadas**](/es/recursos/lecturas/): diez trabajos para leer primero, con una línea de por qué importa cada uno.
+- [**Diseños y datos**](/es/recursos/disenos/): los 12 modelos STL y los parámetros reales de impresión del póster háptico, en abierto en Zenodo.
 - **Lista de comprobación: qué anotar al imprimir un dispositivo** ([inglés](/files/checklist-printing-report-en.pdf) · [español](/files/checklist-printing-report-es.pdf)): PDF de una página.
 </div>
+
+---
+
+*Texto de esta página: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Puedes reutilizarlo citando a Héctor Rivada Rodríguez. Los contenidos de terceros citados aquí conservan sus derechos.*

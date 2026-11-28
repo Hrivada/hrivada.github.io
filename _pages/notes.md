@@ -87,3 +87,7 @@ Source: [systematic review](https://doi.org/10.1016/j.mtcomm.2026.116294) (open 
 - For load-bearing parts, structural integrity should come before saving time or energy.
 
 **Takeaway:** start in the middle, and decide with a test, not with a rule.
+
+---
+
+*Text on this page: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may reuse it with credit to Héctor Rivada Rodríguez. Third-party content cited here keeps its own rights.*

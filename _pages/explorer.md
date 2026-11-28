@@ -14,3 +14,7 @@ Move the controls and see how the main printing settings change a printed bar th
 <script src="/assets/js/explorer.js" defer></script>
 
 Source for the trends: [systematic review](https://doi.org/10.1016/j.mtcomm.2026.116294) (open access). See the [materials guide](/resources/materials/) and the [glossary](/es/recursos/glosario/) (in Spanish).
+
+---
+
+*Text on this page: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may reuse it with credit to Héctor Rivada Rodríguez. Third-party content cited here keeps its own rights.*

@@ -39,3 +39,7 @@ Diez trabajos que conviene leer primero, elegidos entre las referencias de la [r
 
 10. Cojocaru, Frunzaverde, Marginean (2025). On the use of different types of standardized dogbone specimens for tensile tests of PLA printed by MEX. <i>FME Transactions</i> 53(2), 335–343. [doi:10.5937/fme2502326C](https://doi.org/10.5937/fme2502326C)  
    *Una comparación directa de las probetas ISO 527 y ASTM D638.*
+
+---
+
+*Texto de esta página: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Puedes reutilizarlo citando a Héctor Rivada Rodríguez. Los contenidos de terceros citados aquí conservan sus derechos.*

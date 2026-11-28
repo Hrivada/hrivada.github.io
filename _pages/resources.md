@@ -19,5 +19,10 @@ Short, free resources built from the published literature on 3D-printed personal
 - [**FAQ for veterinary clinics**](/resources/faq/): practical questions about materials, strength, skin contact, sterilisation and validation.
 - [**Testing standards guide**](/resources/standards/): which standard for which question (ISO 527, ASTM D638, ISO 10328, ISO 10993-5...).
 - [**Reading list**](/resources/reading/): ten papers to read first, with one line on why each matters.
+- [**Designs and data**](/resources/designs/): the 12 STL models and real print parameters of the haptic poster, open on Zenodo.
 - **Checklist: what to report when printing a device** ([English](/files/checklist-printing-report-en.pdf) · [Spanish](/files/checklist-printing-report-es.pdf)): one-page PDF.
 </div>
+
+---
+
+*Text on this page: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may reuse it with credit to Héctor Rivada Rodríguez. Third-party content cited here keeps its own rights.*
