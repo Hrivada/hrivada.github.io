@@ -556,15 +556,17 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .hr-paths ul { margin: 0; padding-left: 1.1em; }
 @media (max-width: 800px) { .hr-paths { grid-template-columns: 1fr; } }
 
-/* Perro que se asoma (prototipo) */
-.hr-peek { position: relative; margin-top: 6.2em; background: var(--hr-card); border: 1px solid var(--global-border-color); border-left: 4px solid var(--hr-orange); border-radius: 8px; padding: 0.9em 1.2em; }
+/* Gato que se asoma (prototipo) */
+.hr-peek { position: relative; margin-top: 4.2em; background: var(--hr-card); border: 1px solid var(--global-border-color); border-left: 4px solid var(--hr-orange); border-radius: 8px; padding: 0.9em 1.2em; }
 .hr-peek p { margin: 0; }
-.hr-peek-dog { position: absolute; right: 1.4em; bottom: 100%; width: 170px; height: 100px; overflow: hidden; pointer-events: none; }
-.hr-peek-dog svg { display: block; animation: hr-peek 9s ease-in-out infinite; }
-.hr-peek-dog .hr-dog-leg { transform-origin: 139.5px 100px; animation: hr-wave 1.1s ease-in-out infinite; }
-.hr-peek-dog .hr-dog-ear { transform-box: fill-box; transform-origin: 50% 10%; animation: hr-ear 4s ease-in-out infinite; }
-@keyframes hr-peek { 0%, 12% { transform: translateY(104px); } 22%, 78% { transform: translateY(0); } 88%, 100% { transform: translateY(104px); } }
-@keyframes hr-wave { 0%, 100% { transform: rotate(-9deg); } 50% { transform: rotate(9deg); } }
-@keyframes hr-ear { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(4deg); } }
-@media (prefers-reduced-motion: reduce) { .hr-peek-dog svg, .hr-peek-dog .hr-dog-leg, .hr-peek-dog .hr-dog-ear { animation: none; } }
-@media (max-width: 520px) { .hr-peek { margin-top: 1em; } .hr-peek-dog { display: none; } }
+.hr-peek-cat { position: absolute; right: 1.4em; bottom: 100%; width: 90px; height: 58px; overflow: hidden; pointer-events: none; }
+.hr-peek-cat svg { display: block; animation: hr-peek 10s ease-in-out infinite; }
+.hr-peek-cat .hr-cat-leg { transform-origin: 83.5px 64px; animation: hr-wave 1.3s ease-in-out infinite; }
+.hr-peek-cat .hr-cat-ear-r { transform-box: fill-box; transform-origin: 50% 100%; animation: hr-ear 5s ease-in-out infinite; }
+.hr-peek-cat .hr-cat-eyes { transform-box: fill-box; transform-origin: 50% 50%; animation: hr-blink 5s infinite; }
+@keyframes hr-peek { 0%, 12% { transform: translateY(60px); } 22%, 78% { transform: translateY(0); } 88%, 100% { transform: translateY(60px); } }
+@keyframes hr-wave { 0%, 100% { transform: rotate(-7deg); } 50% { transform: rotate(7deg); } }
+@keyframes hr-ear { 0%, 88%, 100% { transform: rotate(0deg); } 92% { transform: rotate(-9deg); } 96% { transform: rotate(0deg); } }
+@keyframes hr-blink { 0%, 90%, 100% { transform: scaleY(1); } 93% { transform: scaleY(0.1); } 96% { transform: scaleY(1); } }
+@media (prefers-reduced-motion: reduce) { .hr-peek-cat svg, .hr-peek-cat .hr-cat-leg, .hr-peek-cat .hr-cat-ear-r, .hr-peek-cat .hr-cat-eyes { animation: none; } }
+@media (max-width: 520px) { .hr-peek { margin-top: 1em; } .hr-peek-cat { display: none; } }
