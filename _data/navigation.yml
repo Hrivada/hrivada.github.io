@@ -18,11 +18,11 @@ main_es:
   - title: "Investigación"
     url: /es/investigacion/
   - title: "Publicaciones"
-    url: /publications/
+    url: /es/publicaciones/
   - title: "Recursos"
     url: /es/recursos/
   - title: "Pósteres y charlas"
-    url: /talks/
+    url: /es/charlas/
   - title: "Premios"
     url: /es/premios/
   - title: '<i class="fas fa-globe" aria-hidden="true"></i> EN'
