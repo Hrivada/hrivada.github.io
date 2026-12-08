@@ -558,20 +558,9 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .hr-paths h3 { margin-top: 0.2em; }
 @media (max-width: 800px) { .hr-paths, .hr-paths-2 { grid-template-columns: 1fr; } }
 
-/* Gato que se asoma (prototipo) */
-.hr-peek { position: relative; margin-top: 4.2em; background: var(--hr-card); border: 1px solid var(--global-border-color); border-left: 4px solid var(--hr-orange); border-radius: 8px; padding: 0.9em 1.2em; }
-.hr-peek p { margin: 0; }
-.hr-peek-cat { position: absolute; right: 1.4em; bottom: 100%; width: 90px; height: 58px; overflow: hidden; pointer-events: none; }
-.hr-peek-cat svg { display: block; animation: hr-peek 10s ease-in-out infinite; }
-.hr-peek-cat .hr-cat-leg { transform-origin: 83.5px 64px; animation: hr-wave 1.3s ease-in-out infinite; }
-.hr-peek-cat .hr-cat-ear-r { transform-box: fill-box; transform-origin: 50% 100%; animation: hr-ear 5s ease-in-out infinite; }
-.hr-peek-cat .hr-cat-eyes { transform-box: fill-box; transform-origin: 50% 50%; animation: hr-blink 5s infinite; }
-@keyframes hr-peek { 0%, 12% { transform: translateY(60px); } 22%, 78% { transform: translateY(0); } 88%, 100% { transform: translateY(60px); } }
-@keyframes hr-wave { 0%, 100% { transform: rotate(-7deg); } 50% { transform: rotate(7deg); } }
-@keyframes hr-ear { 0%, 88%, 100% { transform: rotate(0deg); } 92% { transform: rotate(-9deg); } 96% { transform: rotate(0deg); } }
-@keyframes hr-blink { 0%, 90%, 100% { transform: scaleY(1); } 93% { transform: scaleY(0.1); } 96% { transform: scaleY(1); } }
-@media (prefers-reduced-motion: reduce) { .hr-peek-cat svg, .hr-peek-cat .hr-cat-leg, .hr-peek-cat .hr-cat-ear-r, .hr-peek-cat .hr-cat-eyes { animation: none; } }
-@media (max-width: 520px) { .hr-peek { margin-top: 1em; } .hr-peek-cat { display: none; } }
+/* Tarjeta de colaboración */
+.hr-card { background: var(--hr-card); border: 1px solid var(--global-border-color); border-left: 4px solid var(--hr-orange); border-radius: 8px; padding: 0.9em 1.2em; margin: 0.6em 0 1.2em; }
+.hr-card p { margin: 0; }
 
 /* Publicación destacada */
 .hr-feature { display: block; background: var(--hr-card); border: 1px solid var(--global-border-color); border-left: 5px solid var(--hr-orange); border-radius: 8px; padding: 1em 1.3em; margin: 1.2em 0 1.4em; }
