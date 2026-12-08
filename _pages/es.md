@@ -12,10 +12,10 @@ alt_lang_url: /
 
 [English version](/) · [CV](/es/cv/) ([PDF](/files/CV_Hector_Rivada_Rodriguez_ES.pdf))
 
-Mi investigación desarrolla un flujo de trabajo de bajo coste para diseñar, optimizar y validar dispositivos ortopédicos veterinarios personalizados fabricados mediante impresión 3D FDM.
+Trabajo en una forma de bajo coste de diseñar, probar e imprimir dispositivos ortopédicos a medida para animales con una impresora 3D FDM accesible.
 {: .hr-lead}
 
-Soy ingeniero forestal y agrícola (máster en Ingeniería de Montes) y doctorando en la Universidad de Santiago de Compostela (Campus Terra, Lugo), en el Programa de Doctorado en Ingeniería para el Desarrollo Rural y Civil. Formo parte del grupo de investigación BioMODEM (GI-1720) y colaboro con el grupo AMGeo y el instituto iTERRA.
+Me formé como ingeniero forestal y agrícola (máster en Ingeniería de Montes) y ahora soy doctorando en la Universidad de Santiago de Compostela, en Lugo. Formo parte del grupo de investigación BioMODEM (GI-1720) y estoy vinculado también a AMGeo y al instituto iTERRA.
 
 <div class="hr-feature" markdown="0">
 <span class="hr-feature-tag">Publicación destacada · acceso abierto</span>
@@ -63,12 +63,12 @@ Soy ingeniero forestal y agrícola (máster en Ingeniería de Montes) y doctoran
 - Prótesis y órtesis a medida para animales: diseño, fabricación y validación
 - Escaneado 3D y flujos digitales del paciente al dispositivo impreso
 
-Más sobre la tesis y lo ya publicado: [Investigación](/es/investigacion/).
+Los detalles de la tesis y de lo que ya está publicado están en [Investigación](/es/investigacion/).
 
 ## Colaboraciones
 
 <div class="hr-card" markdown="1">
-Estoy abierto a colaborar con clínicas veterinarias, centros de rehabilitación y centros de recuperación de fauna interesados en dispositivos ortopédicos a medida impresos en 3D. Puedes escribirme a **[hector.rivada@rai.usc.es](mailto:hector.rivada@rai.usc.es)**
+Si trabajas en una clínica veterinaria, un centro de rehabilitación o un centro de recuperación de fauna y un dispositivo a medida impreso en 3D puede ayudarte, hablamos con gusto. Escríbeme a **[hector.rivada@rai.usc.es](mailto:hector.rivada@rai.usc.es)**.
 
 </div>
 

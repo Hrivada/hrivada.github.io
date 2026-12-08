@@ -15,10 +15,10 @@ alt_lang_url: /es/
 
 [Versión en español](/es/) · [CV](/cv/) ([PDF](/files/CV_Hector_Rivada_Rodriguez.pdf))
 
-My research develops a low-cost workflow to design, optimise and validate personalised veterinary orthopaedic devices made by FDM 3D printing.
+I am working on a low-cost way to design, test and print custom orthopaedic devices for animals with an accessible FDM 3D printer.
 {: .hr-lead}
 
-I am a forest and agricultural engineer (MSc in Forest Engineering) and a PhD student at the University of Santiago de Compostela (Campus Terra, Lugo), in the Doctoral Programme in Engineering for Rural and Civil Development. I am a member of the BioMODEM research group (GI-1720) and work with the AMGeo group and the iTERRA institute.
+I trained as a forest and agricultural engineer (MSc in Forest Engineering) and I am now a PhD student at the University of Santiago de Compostela, in Lugo. I work in the BioMODEM research group (GI-1720), and I am also linked to AMGeo and the iTERRA institute.
 
 <div class="hr-feature" markdown="0">
 <span class="hr-feature-tag">Featured publication · open access</span>
@@ -66,12 +66,12 @@ I am a forest and agricultural engineer (MSc in Forest Engineering) and a PhD st
 - Custom prostheses and orthoses for animals: design, fabrication and validation
 - 3D scanning and digital workflows from patient to printed device
 
-More about the thesis and what is already published: [Research](/research/).
+If you want the details of the thesis and what is already published, they are in [Research](/research/).
 
 ## Collaboration
 
 <div class="hr-card" markdown="1">
-I am open to collaborations with veterinary clinics, rehabilitation centres and wildlife recovery centres interested in custom 3D-printed orthopaedic devices. Feel free to get in touch: **[hector.rivada@rai.usc.es](mailto:hector.rivada@rai.usc.es)**
+If you work in a veterinary clinic, a rehabilitation centre or a wildlife recovery centre and a custom 3D-printed device could help, I would be glad to talk. You can write to me at **[hector.rivada@rai.usc.es](mailto:hector.rivada@rai.usc.es)**.
 
 </div>
 
