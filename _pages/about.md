@@ -19,6 +19,13 @@ I am a forest and agricultural engineer (MSc in Forest Engineering) and a PhD st
 
 My research develops a low-cost workflow to design, optimise and validate personalised veterinary orthopaedic devices made by FDM 3D printing.
 
+<div class="hr-feature" markdown="0">
+<span class="hr-feature-tag">Featured publication · open access</span>
+<a class="hr-feature-title" href="https://doi.org/10.1016/j.mtcomm.2026.116294">Polymeric materials in additive manufacturing for personalised orthopaedics: a review on mechanical properties, process optimisation and validation</a>
+<span class="hr-feature-meta">H. Rivada-Rodríguez, J. Rodríguez, A. Conde · <em>Materials Today Communications</em> 57 (2026) 116294 · PRISMA 2020 review of 60 studies</span>
+<span class="hr-feature-links"><a href="/resources/review-in-one-page/">Summary in one page</a> · <a href="/resources/key-studies/">Key studies</a> · <a href="/resources/cite/">Cite</a></span>
+</div>
+
 <div class="hr-stats" markdown="0">
 <div class="hr-stat"><strong>1</strong><span>open-access review (2026)</span></div>
 <div class="hr-stat"><strong>4</strong><span>awards (2024–2026)</span></div>

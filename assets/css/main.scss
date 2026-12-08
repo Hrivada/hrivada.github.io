@@ -572,3 +572,11 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 @keyframes hr-blink { 0%, 90%, 100% { transform: scaleY(1); } 93% { transform: scaleY(0.1); } 96% { transform: scaleY(1); } }
 @media (prefers-reduced-motion: reduce) { .hr-peek-cat svg, .hr-peek-cat .hr-cat-leg, .hr-peek-cat .hr-cat-ear-r, .hr-peek-cat .hr-cat-eyes { animation: none; } }
 @media (max-width: 520px) { .hr-peek { margin-top: 1em; } .hr-peek-cat { display: none; } }
+
+/* Publicación destacada */
+.hr-feature { display: block; background: var(--hr-card); border: 1px solid var(--global-border-color); border-left: 5px solid var(--hr-orange); border-radius: 8px; padding: 1em 1.3em; margin: 1.2em 0 1.4em; }
+.hr-feature span, .hr-feature a.hr-feature-title { display: block; }
+.hr-feature-tag { font-size: 0.72em; letter-spacing: 0.08em; text-transform: uppercase; color: var(--global-text-color-light); margin-bottom: 0.4em; }
+.hr-feature a.hr-feature-title { font-family: "Lora", Georgia, serif; font-size: 1.15em; font-weight: 700; line-height: 1.35; margin-bottom: 0.4em; }
+.hr-feature-meta { font-size: 0.88em; color: var(--global-text-color-light); margin-bottom: 0.5em; }
+.hr-feature-links { font-size: 0.9em; }

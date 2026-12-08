@@ -16,6 +16,13 @@ Soy ingeniero forestal y agrícola (máster en Ingeniería de Montes) y doctoran
 
 Mi investigación desarrolla un flujo de trabajo de bajo coste para diseñar, optimizar y validar dispositivos ortopédicos veterinarios personalizados fabricados mediante impresión 3D FDM.
 
+<div class="hr-feature" markdown="0">
+<span class="hr-feature-tag">Publicación destacada · acceso abierto</span>
+<a class="hr-feature-title" href="https://doi.org/10.1016/j.mtcomm.2026.116294">Polymeric materials in additive manufacturing for personalised orthopaedics: a review on mechanical properties, process optimisation and validation</a>
+<span class="hr-feature-meta">H. Rivada-Rodríguez, J. Rodríguez, A. Conde · <em>Materials Today Communications</em> 57 (2026) 116294 · revisión PRISMA 2020 de 60 estudios</span>
+<span class="hr-feature-links"><a href="/es/recursos/revision/">Resumen en una página</a> · <a href="/es/recursos/estudios-clave/">Estudios clave</a> · <a href="/es/recursos/citar/">Citar</a></span>
+</div>
+
 <div class="hr-stats" markdown="0">
 <div class="hr-stat"><strong>1</strong><span>revisión en acceso abierto (2026)</span></div>
 <div class="hr-stat"><strong>4</strong><span>premios (2024–2026)</span></div>
