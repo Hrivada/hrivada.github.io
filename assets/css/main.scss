@@ -144,7 +144,7 @@ h1, h2, h3,
 .archive__item {
   background: var(--hr-card);
   border: 1px solid var(--global-border-color);
-  border-left: 4px solid var(--hr-orange);
+  border-left: 1px solid var(--global-border-color);
   border-radius: 8px;
   padding: 1em 1.25em;
   margin-bottom: 1.25em;
@@ -210,7 +210,7 @@ h1, h2, h3,
 .hr-stat {
   background: var(--hr-card);
   border: 1px solid var(--global-border-color);
-  border-top: 3px solid var(--hr-orange);
+  border-top: 1px solid var(--global-border-color);
   border-radius: 8px;
   padding: 0.8em 0.6em;
   text-align: center;
@@ -236,7 +236,7 @@ h1, h2, h3,
 .hr-cards li {
   background: var(--hr-card);
   border: 1px solid var(--global-border-color);
-  border-left: 4px solid var(--hr-orange);
+  border-left: 1px solid var(--global-border-color);
   border-radius: 8px;
   padding: 0.9em 1.2em;
   margin-bottom: 1em;
@@ -257,7 +257,7 @@ h1, h2, h3,
   flex: 1;
   background: var(--hr-card);
   border: 1px solid var(--global-border-color);
-  border-top: 3px solid var(--hr-orange);
+  border-top: 1px solid var(--global-border-color);
   border-radius: 8px;
   padding: 0.8em 1em;
   line-height: 1.45;
@@ -434,7 +434,7 @@ h1, h2, h3,
 .hr-term {
   background: var(--hr-card);
   border: 1px solid var(--global-border-color);
-  border-top: 3px solid var(--hr-orange);
+  border-top: 1px solid var(--global-border-color);
   border-radius: 8px;
   padding: 0.7em 0.9em;
 }
@@ -533,7 +533,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .hr-sel label small { color: var(--global-text-color-light); }
 .hr-sel input[type="radio"] { margin-right: 0.5em; accent-color: var(--hr-orange-dark); }
 .hr-res { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0.9em; margin: 1em 0; }
-.hr-res .c { background: var(--hr-card); border: 1px solid var(--global-border-color); border-top: 3px solid var(--hr-orange); border-radius: 8px; padding: 0.7em 1em; line-height: 1.5; }
+.hr-res .c { background: var(--hr-card); border: 1px solid var(--global-border-color); border-top: 1px solid var(--global-border-color); border-radius: 8px; padding: 0.7em 1em; line-height: 1.5; }
 .hr-res .c h3 { margin: 0 0 0.3em; font-size: 1em; }
 .hr-res .c p { margin: 0.3em 0; font-size: 0.92em; }
 .hr-res .k { font-size: 0.75em; text-transform: uppercase; letter-spacing: 0.06em; color: var(--global-text-color-light); }
@@ -551,7 +551,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 
 /* Por dónde empezar */
 .hr-paths { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1em; margin: 1em 0 1.5em; }
-.hr-paths > div { background: var(--hr-card); border: 1px solid var(--global-border-color); border-top: 4px solid var(--hr-orange); border-radius: 8px; padding: 0.8em 1.1em; }
+.hr-paths > div { background: var(--hr-card); border: 1px solid var(--global-border-color); border-top: 1px solid var(--global-border-color); border-radius: 8px; padding: 0.8em 1.1em; }
 .hr-paths p { margin: 0 0 0.4em; }
 .hr-paths ul { margin: 0; padding-left: 1.1em; }
 .hr-paths-2 { grid-template-columns: repeat(2, 1fr); }
@@ -559,11 +559,11 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 @media (max-width: 800px) { .hr-paths, .hr-paths-2 { grid-template-columns: 1fr; } }
 
 /* Tarjeta de colaboración */
-.hr-card { background: var(--hr-card); border: 1px solid var(--global-border-color); border-left: 4px solid var(--hr-orange); border-radius: 8px; padding: 0.9em 1.2em; margin: 0.6em 0 1.2em; }
+.hr-card { background: var(--hr-card); border: 1px solid var(--global-border-color); border-left: 1px solid var(--global-border-color); border-radius: 8px; padding: 0.9em 1.2em; margin: 0.6em 0 1.2em; }
 .hr-card p { margin: 0; }
 
 /* Publicación destacada */
-.hr-feature { display: block; background: var(--hr-card); border: 1px solid var(--global-border-color); border-left: 5px solid var(--hr-orange); border-radius: 8px; padding: 1em 1.3em; margin: 1.2em 0 1.4em; }
+.hr-feature { display: block; background: var(--hr-card); border: 1px solid var(--global-border-color); border-left: 1px solid var(--global-border-color); border-radius: 8px; padding: 1em 1.3em; margin: 1.2em 0 1.4em; }
 .hr-feature span, .hr-feature a.hr-feature-title { display: block; }
 .hr-feature-tag { font-size: 0.72em; letter-spacing: 0.08em; text-transform: uppercase; color: var(--global-text-color-light); margin-bottom: 0.4em; }
 .hr-feature a.hr-feature-title { font-family: "Lora", Georgia, serif; font-size: 1.15em; font-weight: 700; line-height: 1.35; margin-bottom: 0.4em; }
@@ -576,7 +576,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .hr-feature a:hover, .hr-paths a:hover, .hr-card a:hover { text-decoration: underline; }
 
 /* Ficha de publicación */
-.hr-pub { background: var(--hr-card); border: 1px solid var(--global-border-color); border-left: 5px solid var(--hr-orange); border-radius: 8px; padding: 1em 1.3em; margin: 1.2em 0; }
+.hr-pub { background: var(--hr-card); border: 1px solid var(--global-border-color); border-left: 1px solid var(--global-border-color); border-radius: 8px; padding: 1em 1.3em; margin: 1.2em 0; }
 .hr-pub p { margin: 0 0 0.45em; }
 .hr-pub-tag { display: block; font-size: 0.72em; letter-spacing: 0.08em; text-transform: uppercase; color: var(--global-text-color-light); margin-bottom: 0.4em; }
 .page__content .hr-pub h3.hr-pub-title { margin: 0 0 0.4em; font-family: "Lora", Georgia, serif; font-size: 1.15em; line-height: 1.35; }
@@ -585,3 +585,9 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .hr-pub-links { font-size: 0.92em; margin-bottom: 0 !important; }
 .hr-pub a { text-decoration: none; }
 .hr-pub a:hover { text-decoration: underline; }
+
+/* Listas de recursos agrupadas */
+.hr-rlist ul { list-style: none; margin: 0.4em 0 1.4em; padding: 0; border-top: 1px solid var(--global-border-color); }
+.hr-rlist li { padding: 0.65em 0.2em; border-bottom: 1px solid var(--global-border-color); }
+.hr-rlist li p { margin: 0; }
+.hr-rlist li a { font-weight: 600; }
