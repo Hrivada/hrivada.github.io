@@ -41,6 +41,7 @@ Recursos breves y gratuitos construidos a partir de la literatura publicada sobr
 ### Imprimir y reutilizar
 
 <div class="hr-rlist" markdown="1">
+- [**Datos abiertos y reutilización**](/es/recursos/abierto/): qué se publica en abierto, con qué licencia y cómo reutilizarlo.
 - [**Diseños y datos**](/es/recursos/disenos/): los 12 modelos STL y los parámetros reales de impresión del póster háptico, en abierto en Zenodo.
 - [**Imprime tu propio juego de muestras**](/es/recursos/imprime-tu-juego/): cómo imprimir y comparar las muestras abiertas.
 - **Lista de comprobación: qué anotar al imprimir un dispositivo** ([inglés](/files/checklist-printing-report-en.pdf) · [español](/files/checklist-printing-report-es.pdf)): PDF de una página.

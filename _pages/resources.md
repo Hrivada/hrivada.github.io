@@ -41,6 +41,7 @@ Short, free resources built from the published literature on 3D-printed personal
 ### Print and reuse
 
 <div class="hr-rlist" markdown="1">
+- [**Open data and reuse**](/resources/open/): what is published openly, under which licence and how to reuse it.
 - [**Designs and data**](/resources/designs/): the 12 STL models and real print parameters of the haptic poster, open on Zenodo.
 - [**Print your own sample set**](/resources/print-your-own/): how to print and compare the open samples.
 - **Checklist: what to report when printing a device** ([English](/files/checklist-printing-report-en.pdf) · [Spanish](/files/checklist-printing-report-es.pdf)): one-page PDF.
