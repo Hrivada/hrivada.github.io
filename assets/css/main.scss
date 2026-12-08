@@ -574,3 +574,14 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .page__content p.hr-lead { font-size: 1.2em; line-height: 1.5; font-weight: 500; }
 .hr-feature a, .hr-paths a, .hr-stats a, .hr-card a { text-decoration: none; }
 .hr-feature a:hover, .hr-paths a:hover, .hr-card a:hover { text-decoration: underline; }
+
+/* Ficha de publicación */
+.hr-pub { background: var(--hr-card); border: 1px solid var(--global-border-color); border-left: 5px solid var(--hr-orange); border-radius: 8px; padding: 1em 1.3em; margin: 1.2em 0; }
+.hr-pub p { margin: 0 0 0.45em; }
+.hr-pub-tag { display: block; font-size: 0.72em; letter-spacing: 0.08em; text-transform: uppercase; color: var(--global-text-color-light); margin-bottom: 0.4em; }
+.page__content .hr-pub h3.hr-pub-title { margin: 0 0 0.4em; font-family: "Lora", Georgia, serif; font-size: 1.15em; line-height: 1.35; }
+.hr-pub-authors { font-weight: 600; }
+.hr-pub-venue, .hr-pub-abs { font-size: 0.92em; color: var(--global-text-color-light); }
+.hr-pub-links { font-size: 0.92em; margin-bottom: 0 !important; }
+.hr-pub a { text-decoration: none; }
+.hr-pub a:hover { text-decoration: underline; }

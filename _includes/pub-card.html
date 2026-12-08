@@ -1,0 +1,15 @@
+{% assign es = include.lang == "es" %}
+<div class="hr-pub">
+  <span class="hr-pub-tag">{% if es %}Artículo de revista · acceso abierto (CC BY){% else %}Journal article · open access (CC BY){% endif %}</span>
+  <h3 class="hr-pub-title"><a href="https://doi.org/{{ post.doi }}">{{ post.title }}</a></h3>
+  <p class="hr-pub-authors">{% for a in post.authors %}{{ a.name }}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
+  <p class="hr-pub-venue"><em>{{ post.venue }}</em> {{ post.volume }} ({{ post.date | date: "%Y" }}) {{ post.firstpage }} · DOI <a href="https://doi.org/{{ post.doi }}">{{ post.doi }}</a></p>
+  {% if post.excerpt %}<p class="hr-pub-abs">{{ post.excerpt | strip_html }}</p>{% endif %}
+  <p class="hr-pub-links">
+    <a href="https://doi.org/{{ post.doi }}">{% if es %}Leer el artículo{% else %}Read the article{% endif %}</a> ·
+    <a href="{{ post.bibtexurl }}">BibTeX</a> ·
+    <a href="/files/citations-hector-rivada.ris">RIS</a> ·
+    <a href="{% if es %}/es/recursos/citar/{% else %}/resources/cite/{% endif %}">{% if es %}Cómo citar{% else %}How to cite{% endif %}</a> ·
+    <a href="{% if es %}/es/recursos/revision/{% else %}/resources/review-in-one-page/{% endif %}">{% if es %}Resumen en una página{% else %}One-page summary{% endif %}</a>
+  </p>
+</div>

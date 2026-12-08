@@ -15,13 +15,7 @@ Mis artículos también están en [Google Scholar]({{ site.author.googlescholar 
 <hr />
 
 {% for post in site.publications reversed %}
-<div class="list__item">
-  <article class="archive__item">
-    <h3 class="archive__item-title"><a href="{{ post.url }}" rel="permalink">{{ post.title }}</a></h3>
-    <p class="page__meta">Publicado en <i>{{ post.venue }}</i>, {{ post.date | date: "%Y" }}{% if post.doi %} · DOI <a href="https://doi.org/{{ post.doi }}">{{ post.doi }}</a>{% endif %}</p>
-    {% if post.excerpt %}<p class="archive__item-excerpt">{{ post.excerpt | markdownify | remove: '<p>' | remove: '</p>' }}</p>{% endif %}
-  </article>
-</div>
+  {% include pub-card.html lang="es" %}
 {% endfor %}
 
-Cómo citar y descargar las referencias (`.bib`, `.ris`): [Citar](/es/citar/).
+Los títulos de los artículos están en inglés, el idioma en que se publicaron.
