@@ -14,7 +14,7 @@ Answer four questions and get an orientation on which material to consider, draw
 <div id="hr-selector"></div>
 <script src="/assets/js/selector.js" defer></script>
 
-See also: [materials guide](/resources/materials-guide/) · [printing parameters explorer](/resources/explorer/) · [FAQ for veterinary clinics](/resources/faq/).
+See also: [materials guide](/resources/materials/) · [printing parameters explorer](/resources/explorer/) · [FAQ for veterinary clinics](/resources/faq/).
 
 
 ---

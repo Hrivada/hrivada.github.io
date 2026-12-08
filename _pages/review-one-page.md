@@ -38,7 +38,7 @@ The review rates the evidence for each material family at four levels. Most of w
 *High: several studies with standardised testing. Moderate: established models under simplified loading. Low: preliminary feasibility or non-standardised tests. None: no direct data. Adapted from Table 3 of the review.*
 
 <div class="hr-cards" markdown="1">
-- [**Materials guide**](/resources/materials-guide/): values for each polymer, as reported in the review.
+- [**Materials guide**](/resources/materials/): values for each polymer, as reported in the review.
 - [**Printing parameters explorer**](/resources/explorer/): how orientation, layer height and infill change a part.
 - [**Reading list**](/resources/reading/): ten papers to read first.
 </div>
