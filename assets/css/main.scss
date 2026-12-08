@@ -571,4 +571,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .hr-feature-links { font-size: 0.9em; }
 
 /* Frase de apertura */
-.hr-lead { font-size: 1.12em; line-height: 1.55; color: var(--global-text-color); }
+.page__content p.hr-lead { font-size: 1.2em; line-height: 1.5; font-weight: 500; }
+.hr-feature a, .hr-paths a, .hr-stats a, .hr-card a { text-decoration: none; }
+.hr-feature a:hover, .hr-paths a:hover, .hr-card a:hover { text-decoration: underline; }

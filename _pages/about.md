@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "About"
+title: "Research profile"
 og_title: "Héctor Rivada Rodríguez – Low-cost 3D-printed veterinary orthopaedics"
 author_profile: true
 lang: en
@@ -13,7 +13,7 @@ alt_lang: es
 alt_lang_url: /es/
 ---
 
-*[Versión en español](/es/)* · *[CV](/cv/)* (*[PDF](/files/CV_Hector_Rivada_Rodriguez.pdf)*)
+[Versión en español](/es/) · [CV](/cv/) ([PDF](/files/CV_Hector_Rivada_Rodriguez.pdf))
 
 My research develops a low-cost workflow to design, optimise and validate personalised veterinary orthopaedic devices made by FDM 3D printing.
 {: .hr-lead}

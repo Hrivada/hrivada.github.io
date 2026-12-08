@@ -1,6 +1,6 @@
 ---
 permalink: /es/
-title: "Sobre mí"
+title: "Perfil investigador"
 og_title: "Héctor Rivada Rodríguez – Ortopedia veterinaria impresa en 3D de bajo coste"
 author_profile: true
 lang: es
@@ -10,7 +10,7 @@ alt_lang: en
 alt_lang_url: /
 ---
 
-*[English version](/)* · *[CV](/es/cv/)* (*[PDF](/files/CV_Hector_Rivada_Rodriguez_ES.pdf)*)
+[English version](/) · [CV](/es/cv/) ([PDF](/files/CV_Hector_Rivada_Rodriguez_ES.pdf))
 
 Mi investigación desarrolla un flujo de trabajo de bajo coste para diseñar, optimizar y validar dispositivos ortopédicos veterinarios personalizados fabricados mediante impresión 3D FDM.
 {: .hr-lead}
