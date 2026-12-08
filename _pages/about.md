@@ -71,7 +71,7 @@ More about the thesis and what is already published: [Research](/research/).
 ## Collaboration
 
 <div class="hr-card" markdown="1">
-I am open to collaborations with veterinary clinics, rehabilitation centres and wildlife recovery centres interested in custom 3D-printed orthopaedic devices. Feel free to get in touch: **hector.rivada@rai.usc.es**
+I am open to collaborations with veterinary clinics, rehabilitation centres and wildlife recovery centres interested in custom 3D-printed orthopaedic devices. Feel free to get in touch: **[hector.rivada@rai.usc.es](mailto:hector.rivada@rai.usc.es)**
 
 </div>
 

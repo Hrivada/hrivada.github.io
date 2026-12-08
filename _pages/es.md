@@ -68,7 +68,7 @@ Más sobre la tesis y lo ya publicado: [Investigación](/es/investigacion/).
 ## Colaboraciones
 
 <div class="hr-card" markdown="1">
-Estoy abierto a colaborar con clínicas veterinarias, centros de rehabilitación y centros de recuperación de fauna interesados en dispositivos ortopédicos a medida impresos en 3D. Puedes escribirme a **hector.rivada@rai.usc.es**
+Estoy abierto a colaborar con clínicas veterinarias, centros de rehabilitación y centros de recuperación de fauna interesados en dispositivos ortopédicos a medida impresos en 3D. Puedes escribirme a **[hector.rivada@rai.usc.es](mailto:hector.rivada@rai.usc.es)**
 
 </div>
 

@@ -30,7 +30,7 @@ My doctoral research aims to develop a **low-cost workflow to design, optimise a
 
 Open access: [Materials Today Communications 57, 116294](https://doi.org/10.1016/j.mtcomm.2026.116294).
 
-**Hands-on poster (2026).** A poster with printed samples that lets visitors *touch* how orientation, layer height and infill change a part. It received a Best Poster Award at the II Campus Terra Congress. [Poster and files](/talks/2026-10-21-campus-terra-haptic-poster) (DOI 10.5281/zenodo.23569034).
+**Hands-on poster (2026).** A poster with printed samples that lets visitors *touch* how orientation, layer height and infill change a part. It received a Best Poster Award at the II Campus Terra Congress. [Poster and files](/talks/2026-10-21-campus-terra-haptic-poster) (DOI [10.5281/zenodo.23569034](https://doi.org/10.5281/zenodo.23569034)).
 
 ## Timeline
 
@@ -46,4 +46,4 @@ Work in progress is not shown here until it is published.
 
 ## Collaboration
 
-I am open to collaborations with veterinary clinics, rehabilitation centres and wildlife recovery centres: **hector.rivada@rai.usc.es**
+I am open to collaborations with veterinary clinics, rehabilitation centres and wildlife recovery centres: **[hector.rivada@rai.usc.es](mailto:hector.rivada@rai.usc.es)**

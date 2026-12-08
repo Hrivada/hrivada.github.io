@@ -26,4 +26,4 @@ Los enlaces a ORCID, Zenodo, ResearchGate, Google Scholar, LinkedIn y otros siti
 
 ## Contacto
 
-Dudas sobre esta página: hector.rivada@rai.usc.es
+Dudas sobre esta página: [hector.rivada@rai.usc.es](mailto:hector.rivada@rai.usc.es)

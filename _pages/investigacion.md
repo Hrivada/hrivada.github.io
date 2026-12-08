@@ -30,7 +30,7 @@ Mi tesis busca desarrollar un **flujo de trabajo de bajo coste para diseñar, op
 
 Acceso abierto: [Materials Today Communications 57, 116294](https://doi.org/10.1016/j.mtcomm.2026.116294).
 
-**Póster háptico (2026).** Un póster con muestras impresas que permite *tocar* cómo cambian una pieza la orientación, la altura de capa y el relleno. Recibió un premio al mejor póster en el II Congreso Campus Terra. [Póster y archivos](/talks/2026-10-21-campus-terra-haptic-poster) (DOI 10.5281/zenodo.23569034).
+**Póster háptico (2026).** Un póster con muestras impresas que permite *tocar* cómo cambian una pieza la orientación, la altura de capa y el relleno. Recibió un premio al mejor póster en el II Congreso Campus Terra. [Póster y archivos](/talks/2026-10-21-campus-terra-haptic-poster) (DOI [10.5281/zenodo.23569034](https://doi.org/10.5281/zenodo.23569034)).
 
 ## Cronología
 
@@ -46,4 +46,4 @@ El trabajo en curso no se muestra aquí hasta que esté publicado.
 
 ## Colaboración
 
-Estoy abierto a colaborar con clínicas veterinarias, centros de rehabilitación y de recuperación de fauna: **hector.rivada@rai.usc.es**
+Estoy abierto a colaborar con clínicas veterinarias, centros de rehabilitación y de recuperación de fauna: **[hector.rivada@rai.usc.es](mailto:hector.rivada@rai.usc.es)**

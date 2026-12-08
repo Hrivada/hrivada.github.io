@@ -44,7 +44,7 @@ Material and batch, printing temperatures, speed, layer height, infill, orientat
 
 ## Questions?
 
-hector.rivada@rai.usc.es
+[hector.rivada@rai.usc.es](mailto:hector.rivada@rai.usc.es)
 
 ---
 

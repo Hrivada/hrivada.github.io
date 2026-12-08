@@ -44,7 +44,7 @@ Material y lote, temperaturas de impresión, velocidad, altura de capa, relleno,
 
 ## ¿Preguntas?
 
-hector.rivada@rai.usc.es
+[hector.rivada@rai.usc.es](mailto:hector.rivada@rai.usc.es)
 
 ---
 

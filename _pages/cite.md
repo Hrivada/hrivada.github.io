@@ -65,7 +65,7 @@ BibTeX works with LaTeX and Overleaf; RIS opens in Zotero, Mendeley, EndNote and
 
 ## Contact
 
-hector.rivada@rai.usc.es
+[hector.rivada@rai.usc.es](mailto:hector.rivada@rai.usc.es)
 
 ---
 

@@ -65,7 +65,7 @@ BibTeX sirve para LaTeX y Overleaf; RIS se abre en Zotero, Mendeley, EndNote y C
 
 ## Contacto
 
-hector.rivada@rai.usc.es
+[hector.rivada@rai.usc.es](mailto:hector.rivada@rai.usc.es)
 
 ---
 
