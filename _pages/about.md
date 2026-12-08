@@ -15,9 +15,10 @@ alt_lang_url: /es/
 
 *[Versión en español](/es/)* · *[CV](/cv/)* (*[PDF](/files/CV_Hector_Rivada_Rodriguez.pdf)*)
 
-I am a forest and agricultural engineer (MSc in Forest Engineering) and a PhD student at the University of Santiago de Compostela (Campus Terra, Lugo), in the Doctoral Programme in Engineering for Rural and Civil Development. I am a member of the BioMODEM research group (GI-1720) and work with the AMGeo group and the iTERRA institute.
-
 My research develops a low-cost workflow to design, optimise and validate personalised veterinary orthopaedic devices made by FDM 3D printing.
+{: .hr-lead}
+
+I am a forest and agricultural engineer (MSc in Forest Engineering) and a PhD student at the University of Santiago de Compostela (Campus Terra, Lugo), in the Doctoral Programme in Engineering for Rural and Civil Development. I am a member of the BioMODEM research group (GI-1720) and work with the AMGeo group and the iTERRA institute.
 
 <div class="hr-feature" markdown="0">
 <span class="hr-feature-tag">Featured publication · open access</span>
