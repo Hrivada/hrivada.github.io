@@ -48,4 +48,6 @@ Material and batch, printing temperatures, speed, layer height, infill, orientat
 
 ---
 
+[Download this page as a one-page sheet (PDF)](/files/clinic-sheet-en.pdf) to print or share in the clinic.
+
 *Text on this page: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may reuse it with credit to Héctor Rivada Rodríguez. Third-party content cited here keeps its own rights.*
