@@ -13,7 +13,7 @@ jobs:
   lychee:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Collect external URLs from the content
         run: |
           grep -rhoE 'https?://[^] )"<>`]+' _pages _publications _talks _data/*.yml README.md CITATION.cff \
