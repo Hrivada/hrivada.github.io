@@ -62,6 +62,7 @@ BibTeX sirve para LaTeX y Overleaf; RIS se abre en Zotero, Mendeley, EndNote y C
 - [Cámara de Comercio de Pontevedra: VI Premio Cámara de Comercio–Ence a la Innovación Forestal](https://www.camarapvv.com/index.php?option=com_content&view=article&id=3146%3A2026-06-11-12-10-54&catid=1%3Anoticias&Itemid=125&lang=es) (noticia)
 - [Entrega del premio, reel de Instagram](https://www.instagram.com/reel/DaP68FYhlPl/)
 - [*El Progreso*: ganadores del Premio IdeaLugo](https://www.elprogreso.es/lugo/ganador-premio-idealugo/202611240500002016138.html) (noticia)
+- [*El Progreso*: acto de entrega del Premio IdeaLugo](https://www.elprogreso.es/lugo/proyecto-transformar-manzanas-que-recogen-sidra-gana-premio-idealugo/202612152058472021070.html) (crónica) y [vídeo](https://www.elprogreso.es/lugo/premios-idealugo/202612152036172021060.html)
 
 ## Contacto
 

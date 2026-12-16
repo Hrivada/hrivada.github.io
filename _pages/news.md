@@ -15,7 +15,7 @@ Subscribe: [Atom feed](/news.xml) (for readers like Feedly).
 ## 2026
 
 - **Nov 2026** — New [Resources](/resources/) section: materials guide, printing-parameters explorer, glossary, FAQ for veterinary clinics, reading list, open designs and data.
-- **Nov 2026** — **Runner-up (accésit) at the IdeaLugo Award** for an idea on using surplus eucalyptus wood, from my undergraduate thesis. See [Awards](/awards/).
+- **Nov 2026** — **Runner-up (accésit) at the IdeaLugo Award** for an idea on using surplus eucalyptus wood, from my undergraduate and master's theses. Received at the award ceremony on 15 Dec. See [Awards](/awards/).
 - **Oct 2026** — Poster and oral communication published with a DOI on Zenodo: [poster](https://doi.org/10.5281/zenodo.23569034) and [slides](https://doi.org/10.5281/zenodo.23622670).
 - **Oct 2026** — **Best Poster Award** at the II Iberian Early-Career Researchers' Congress of the Campus Terra (Lugo) for the haptic 3D-printed poster [*Touching 3D Printing*](/talks/2026-10-21-campus-terra-haptic-poster).
 - **Oct 2026** — Review published in *Materials Today Communications*: [Polymeric materials in additive manufacturing for personalised orthopaedics](https://doi.org/10.1016/j.mtcomm.2026.116294) (open access). Summary: [the review in one page](/resources/review-in-one-page/).

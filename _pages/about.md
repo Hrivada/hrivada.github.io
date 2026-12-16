@@ -77,7 +77,7 @@ If you work in a veterinary clinic, a rehabilitation centre or a wildlife recove
 
 ## News
 
-- **Nov 2026** — **Runner-up (accésit) at the IdeaLugo Award** for an idea on using surplus eucalyptus wood, from my undergraduate thesis. See [Awards](/awards/).
+- **Nov 2026** — **Runner-up (accésit) at the IdeaLugo Award** for an idea on using surplus eucalyptus wood, from my undergraduate and master's theses. Received at the award ceremony on 15 Dec. See [Awards](/awards/).
 - **Oct 2026** — **Best Poster Award** at the II Iberian Early-Career Researchers' Congress of the Campus Terra (Lugo) for the haptic 3D-printed poster [*Touching 3D Printing*](/talks/2026-10-21-campus-terra-haptic-poster).
 - **Oct 2026** — Review published in *Materials Today Communications*: [Polymeric materials in additive manufacturing for personalised orthopaedics](https://doi.org/10.1016/j.mtcomm.2026.116294) (open access).
 

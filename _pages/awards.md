@@ -10,7 +10,7 @@ alt_lang_url: /es/premios/
 ---
 
 <div class="hr-cards" markdown="1">
-- **Nov 2026** — **Runner-up (accésit), IdeaLugo Award** (Fundación CEL, with *El Progreso*). Idea for using surplus *Eucalyptus globulus* wood from harvesting, from my undergraduate thesis. [News](https://www.elprogreso.es/lugo/ganador-premio-idealugo/202611240500002016138.html)
+- **Nov 2026** — **Runner-up (accésit), IdeaLugo Award** (Fundación CEL, with *El Progreso*). Idea for using mature *Eucalyptus globulus* wood left over from harvesting to make spirit drinks; it started in my undergraduate thesis and was developed further in my master's thesis. Presented at the award ceremony in Lugo on 15 Dec 2026. Press: [announcement](https://www.elprogreso.es/lugo/ganador-premio-idealugo/202611240500002016138.html), [ceremony report](https://www.elprogreso.es/lugo/proyecto-transformar-manzanas-que-recogen-sidra-gana-premio-idealugo/202612152058472021070.html) and [video](https://www.elprogreso.es/lugo/premios-idealugo/202612152036172021060.html) (*El Progreso*, in Spanish).
 
 - **Oct 2026** — **Best Poster Award**, II Iberian Early-Career Researchers' Congress of the Campus Terra: *Roots of Knowledge 2026* (Universidade de Santiago de Compostela, Lugo). Poster: [*Touching 3D Printing: A Haptic and Interactive Format for Understanding the Influence of Manufacturing Parameters on Personalized Orthopedics*](/talks/2026-10-21-campus-terra-haptic-poster).
 

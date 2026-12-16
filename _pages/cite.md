@@ -62,6 +62,7 @@ BibTeX works with LaTeX and Overleaf; RIS opens in Zotero, Mendeley, EndNote and
 - [Cámara de Comercio de Pontevedra: VI Cámara de Comercio–Ence Award for Forest Innovation](https://www.camarapvv.com/index.php?option=com_content&view=article&id=3146%3A2026-06-11-12-10-54&catid=1%3Anoticias&Itemid=125&lang=es) (news, Spanish)
 - [Award ceremony, Instagram reel](https://www.instagram.com/reel/DaP68FYhlPl/)
 - [*El Progreso*: IdeaLugo Award winners](https://www.elprogreso.es/lugo/ganador-premio-idealugo/202611240500002016138.html) (news, Spanish)
+- [*El Progreso*: IdeaLugo award ceremony](https://www.elprogreso.es/lugo/proyecto-transformar-manzanas-que-recogen-sidra-gana-premio-idealugo/202612152058472021070.html) (report, Spanish) and [video](https://www.elprogreso.es/lugo/premios-idealugo/202612152036172021060.html)
 
 ## Contact
 

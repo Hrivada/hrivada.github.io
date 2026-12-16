@@ -10,7 +10,7 @@ alt_lang_url: /awards/
 ---
 
 <div class="hr-cards" markdown="1">
-- **Nov. 2026** — **Accésit del Premio IdeaLugo** (Fundación CEL, con *El Progreso*). Idea de aprovechamiento de madera sobrante de las cortas de *Eucalyptus globulus*, del Trabajo Fin de Grado. [Noticia](https://www.elprogreso.es/lugo/ganador-premio-idealugo/202611240500002016138.html)
+- **Nov. 2026** — **Accésit del Premio IdeaLugo** (Fundación CEL, con *El Progreso*). Idea de aprovechamiento de la madera madura de *Eucalyptus globulus* que sobra de las cortas para elaborar bebidas espirituosas; nació en el Trabajo Fin de Grado y se desarrolló más en el Trabajo Fin de Máster. Entrega de premios en Lugo el 15 de diciembre de 2026. Prensa: [fallo](https://www.elprogreso.es/lugo/ganador-premio-idealugo/202611240500002016138.html), [crónica del acto](https://www.elprogreso.es/lugo/proyecto-transformar-manzanas-que-recogen-sidra-gana-premio-idealugo/202612152058472021070.html) y [vídeo](https://www.elprogreso.es/lugo/premios-idealugo/202612152036172021060.html) (*El Progreso*).
 
 - **Oct. 2026** — **Premio al mejor póster**, II Congreso Ibérico de Mocidade Investigadora Campus Terra *Raíces do Coñecemento* (Universidade de Santiago de Compostela, Lugo). Póster: [*Touching 3D Printing: A Haptic and Interactive Format for Understanding the Influence of Manufacturing Parameters on Personalized Orthopedics*](/talks/2026-10-21-campus-terra-haptic-poster).
 
